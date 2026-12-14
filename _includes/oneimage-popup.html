@@ -1,0 +1,51 @@
+<div id="oneimage-promo-modal" role="dialog" aria-modal="false" aria-labelledby="oneimage-promo-title"
+     style="display:none; position:fixed; bottom:20px; right:20px; z-index:9999; width:calc(100% - 40px); max-width:340px;
+            background:#1e232a; color:#fff; border-radius:12px; padding:18px 20px;
+            box-shadow:0 12px 32px rgba(0,0,0,0.35); font-family:inherit;">
+  <button id="oneimage-promo-close" type="button" aria-label="Close popup"
+          style="position:absolute; top:10px; right:12px; background:none; border:none;
+                 color:#aaa; font-size:20px; cursor:pointer; line-height:1;">&times;</button>
+  <h4 id="oneimage-promo-title" style="margin:0 0 8px; font-size:1.05em; color:#fff;">
+    Try OneImage.fyi
+  </h4>
+  <p style="margin:0 0 14px; font-size:0.9em; line-height:1.45; color:#d0d7de;">
+    I built a real-time multiplayer image puzzle game with end-to-end encrypted images. Play free in your browser!
+  </p>
+  <a id="oneimage-promo-cta" href="https://oneimage.fyi" target="_blank" rel="noopener"
+     style="display:inline-block; background:#3b82f6; color:#fff; text-decoration:none;
+            padding:8px 14px; border-radius:8px; font-weight:600; font-size:0.9em;">
+    Play Now &rarr;
+  </a>
+</div>
+
+<script>
+  (function () {
+    var KEY = 'oneimage_promo_dismissed_v1';
+    try {
+      if (localStorage.getItem(KEY)) return;
+    } catch (e) { return; }
+
+    var modal = document.getElementById('oneimage-promo-modal');
+    var closeBtn = document.getElementById('oneimage-promo-close');
+    var ctaBtn = document.getElementById('oneimage-promo-cta');
+    if (!modal) return;
+
+    function dismiss() {
+      modal.style.display = 'none';
+      try { localStorage.setItem(KEY, '1'); } catch (e) {}
+    }
+
+    setTimeout(function () {
+      try { localStorage.setItem(KEY, '1'); } catch (e) {}
+      modal.style.display = 'block';
+    }, 4000);
+
+    if (closeBtn) closeBtn.addEventListener('click', dismiss);
+    if (ctaBtn) ctaBtn.addEventListener('click', dismiss);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal.style.display === 'block') {
+        dismiss();
+      }
+    });
+  })();
+</script>

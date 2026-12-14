@@ -32,6 +32,11 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
+        {% if page.collection == 'posts' %}
+          <p class="oneimage-blog-banner" style="font-size:0.9em; padding:0.55em 0.9em; margin:0 0 1.25em; border-left:3px solid #3b82f6; background:rgba(59,130,246,0.08); border-radius:4px;">
+            🧩 Taking a quick break? Try <a href="https://oneimage.fyi" target="_blank" rel="noopener"><strong>OneImage.fyi</strong></a> — a free, real-time multiplayer image puzzle I built (no sign-up needed).
+          </p>
+        {% endif %}
         {% if page.toc %}
           <aside class="sidebar__right {% if page.toc_sticky %}sticky{% endif %}">
             <nav class="toc">
