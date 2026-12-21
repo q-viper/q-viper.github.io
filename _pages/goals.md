@@ -3,6 +3,7 @@ permalink: /upgrading_everyday/
 title: "Upgrading Myself Everyday"
 layout: "splash"
 disallow: true
+sitemap: false
 ---
 # Upgrading Myself Everyday 
 [2021-Dec-13] Since the year 2021 is ending within few weeks, I am making few goals for myself to track and codify my life a little bit. Yearly goals includes: 

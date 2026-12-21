@@ -12,19 +12,19 @@ tags:
   - cnn
   - python computer vision
 header:
-  teaser: assets/face-mask-images/heroku-test.png
+  teaser: assets/face-mask-images/heroku-test.PNG
 subtitle: A CNN clasifier using Keras.
+description: "Part 2: Build a Streamlit interface for the face mask classifier and deploy it to Heroku."
 ---
 I might stop writing new blogs on this site so please visit [dataqoil.com](https://dataqoil.com) for more cool kinds of stuff.
 
 This is a part 2 of a blogging series.
 * [Part 1: Deploying Face Mask Classifier on Heroku: Building a Classifier]({{site.url}}/2020/10/12/deploying-face-mask-classifier-on-heroku-classifier/)
-* [Part 2: Deploying Face Mask Classifier on Heroku: Deploy It]({{site.url}}/2020/10/14/deploying-face-mask-classifier-on-heroku-deploy/)
+* [Part 2: Deploying Face Mask Classifier on Heroku: Deploy It]({{site.url}}/2020/10/13/deploying-face-mask-classifier-on-heroku-deploy/)
 
 **Contents**
 * TOC
 {:toc}
-# Deploying Face Mask Classifer: Using Streamlit and Heroku
 This is hard times for everyone due to COVID-19. And even while dialing someone, now our Telicom suggests us to use mask whenever we come out of our room. Yeah and then some really great engineers started to think about making a system which can classify the face mask. And from few weeks, my LinkedIn feed was full of these projects. So I tried to do it myself also.
 
 ## Streamlit
@@ -191,7 +191,7 @@ In order to test it locally, make sure the terminal is on same directory as proj
 ## Deploy on Heroku
 Before deploying onto heroku, we need to have our some files ready. Our Project structure should be like below.
 
-![image]({{site.url}}/assets/face-mask-images/proj-str.png)
+![image]({{site.url}}/assets/face-mask-images/proj-str.PNG)
 
 ### Requirements.txt
 So from your working project directory, with virtual environment still running, do `pip freeze>requirements.txt` or you can make a file named requirements.txt and add below code under that file.
@@ -226,12 +226,12 @@ enableCORS = false
 
 You need to have active heroku account. Then go to new app or create new app.
 
-![image]({{site.url}}/assets/face-mask-images/heroku-dashboard.png)
+![image]({{site.url}}/assets/face-mask-images/heroku-dashboard.PNG)
 
 * Give your app a proper name.
 * Then you might see the web page like below.
 
-![image]({{site.url}}/assets/face-mask-images/heroku-git.png)
+![image]({{site.url}}/assets/face-mask-images/heroku-git.PNG)
 
 * Now download the Heroku cli and install it.
 * Login to the Heroku.
@@ -259,25 +259,25 @@ Sometimes lots of errors occurs while deploying and one of popular is file size 
 
 ## Demo
 
-![image]({{site.url}}/assets/face-mask-images/heroku-test.png)
-![image]({{site.url}}/assets/face-mask-images/heroku-test2.png)
+![image]({{site.url}}/assets/face-mask-images/heroku-test.PNG)
+![image]({{site.url}}/assets/face-mask-images/heroku-test2.PNG)
 
 
 
 ### Why not read more?
 * [Gesture Based Visually Writing System Using OpenCV and Python]({{site.url}}/2020/08/01/gesture-based-visually-writing-system-using-opencv-and-python/)
-* [Gesture Based Visually Writing System: Adding Visual User Interface]({{site.url}}/2020/08/11/gesture-based-visually-writing-system-make-a-visual-user-interface/)
+* [Gesture Based Visually Writing System: Adding Visual User Interface]({{site.url}}/2020/08/10/gesture-based-visually-writing-system-make-a-visual-user-interface/)
 * [Gesture Based Visually Writing System: Adding Virtual Animationn, New Mode and New VUI]({{site.url}}/2020/08/14/gesture-based-visually-writing-system-adding-virtual-animation-new-mode-and-new-vui/)
-* [Gesture Based Visually Writing System: Add Slider, More Colors and Optimized OOP code]({{site.url}}/2020/08/21/gesture-based-visually-writing-system-add-slider-more-colors-and-optimized-code/)
-* [Gesture Based Visually Writing System: A Web App]({{site.url}}/2020/08/29/gesture-based-visually-writing-system-web-app/)
+* [Gesture Based Visually Writing System: Add Slider, More Colors and Optimized OOP code]({{site.url}}/2020/08/20/gesture-based-visually-writing-system-add-slider-more-colors-and-optimized-code/)
+* [Gesture Based Visually Writing System: A Web App]({{site.url}}/2020/08/28/gesture-based-visually-writing-system-web-app/)
 * [Contour Based Game: Break The Bricks]({{site.url}}/2020/08/16/contour-based-game-break-the-bricks/)
 * [Linear Regression from Scratch]({{site.url}}/2020/08/07/writing-a-linear-regression-class-from-scratch-using-python/)
 * [Writing Popular ML Optimizers from Scratch]({{site.url}}/2020/06/05/writing-popular-machine-learning-optimizers-from-scratch-on-python/)
-* [Feed Forward Neural Network from Scratch]({{site.url}}/2020/05/30/writing-a-deep-neural-network-from-scratch-on-python/)
+* [Feed Forward Neural Network from Scratch]({{site.url}}/2020/05/29/writing-a-deep-neural-network-from-scratch-on-python/)
 * [Convolutional Neural Networks from Scratch]({{site.url}}/2020/06/05/convolutional-neural-networks-from-scratch-on-python/)
-* [Writing a Simple Image Processing Class from Scratch]({{site.url}}/2020/05/30/image-processing-class-from-scratch-on-python/)
+* [Writing a Simple Image Processing Class from Scratch]({{site.url}}/2020/05/29/image-processing-class-from-scratch-on-python/)
 * [Deploying a RASA Chatbot on Android using Unity3d]({{site.url}}/2020/08/04/deploying-a-simple-rasa-chatbot-on-unity3d-project-to-make-a-chatbot-for-android-devices/)
-* [Naive Bayes for text classifications: Scratch to Framework]({{site.url}}/2020/03/04/text-classification-using-naive-bayes-scratch-to-the-framework/)
+* [Naive Bayes for text classifications: Scratch to Framework]({{site.url}}/2020/03/03/text-classification-using-naive-bayes-scratch-to-the-framework/)
 * [Simple OCR for Devanagari Handwritten Text]({{site.url}}/2020/02/25/building-ocr-for-devanagari-handwritten-character/)
 
 

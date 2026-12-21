@@ -12,6 +12,7 @@ tags:
   - blender
   - blender vs maya
   - maya
+description: "How students and educators can legally download and use Autodesk Maya 3D for free with an educational license."
 ---
 <!-- wp:image {"id":205,"width":264,"height":264,"sizeSlug":"large"} -->
 <figure class="wp-block-image size-large is-resized"><img src="{{site.url}}/wp-content/uploads/2020/03/image.jpeg" alt="autodesk maya" class="wp-image-205" width="264" height="264"/></figure>

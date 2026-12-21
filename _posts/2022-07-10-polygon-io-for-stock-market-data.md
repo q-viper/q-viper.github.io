@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Polygon.io Stock Market Data in Python: REST Aggregates, WebSockets, pandas, and Realtime Streams"
+title: "Polygon.io Stock Market Data in Python: REST & Streams"
 date: 2022-07-10 09:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -18,8 +18,8 @@ tags:
   - "pandas"
   - "OHLC"
   - "Aggregates"
-description: "A beginner-friendly guide to using Polygon.io stock market data in Python, including API keys, REST aggregate bars, pandas DataFrames, WebSocket streams, and realtime minute candles."
-excerpt: "Learn how to use Polygon.io stock market data in Python with REST APIs, aggregate OHLC bars, pandas DataFrames, and WebSocket realtime streams."
+description: "Fetch stock OHLC bars and realtime WebSocket streams in Python using the Polygon.io API and pandas DataFrames."
+excerpt: "Fetch stock OHLC bars and realtime WebSocket streams in Python using the Polygon.io API and pandas DataFrames."
 header:
   teaser: assets/polygon/dashboard.png
   og_image: assets/polygon/dashboard.png

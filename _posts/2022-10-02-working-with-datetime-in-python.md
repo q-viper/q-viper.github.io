@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Working with Datetime in Python: datetime, timedelta, Timezones, zoneinfo, pytz, Pendulum, and pandas"
+title: "Working with Datetime and Timezones in Python"
 date: 2022-10-02 01:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -17,8 +17,8 @@ tags:
   - "pendulum"
   - "pandas"
   - "date parsing"
-description: "A beginner-friendly guide to working with datetime in Python, including date parsing, formatting, timedelta, timezones, zoneinfo, pytz, pendulum, pandas, and real-world examples."
-excerpt: "Learn how to work with dates and times in Python using datetime, timedelta, strptime, strftime, timestamps, timezones, zoneinfo, pytz, pendulum, and pandas."
+description: "Work with dates, timedelta, strptime, timezones, zoneinfo, pytz, Pendulum, and pandas timestamps in Python."
+excerpt: "Work with dates, timedelta, strptime, timezones, zoneinfo, pytz, Pendulum, and pandas timestamps in Python."
 header:
   teaser: assets/python/datetime.png
   og_image: assets/python/datetime.png

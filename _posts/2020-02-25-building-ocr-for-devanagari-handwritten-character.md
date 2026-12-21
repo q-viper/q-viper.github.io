@@ -15,6 +15,7 @@ tags:
   - image processing
   - ocr
   - python computer vision
+description: "Build a handwritten Devanagari character OCR system using Keras, OpenCV, and NumPy, from ROI cropping to segmentation."
 ---
 <!-- wp:heading {"level":4} -->
 <h4>Using Keras, OpenCv, Numpy build a simple&nbsp;OCR.</h4>
@@ -134,7 +135,7 @@ tags:
 <!-- /wp:image -->
  
 <!-- wp:paragraph -->
-<p>Finding the real position of text is another problem. Because on real time, image can consists lot of noise and there is always a chance of finding the false shapes. To handle this I have wrote some formula. Here I set the some pixel values to be noise and neglect them. Then we keep checking from the top of the image. Whenever we find the foreground pixels more than the noise value, we crop the image from the position <em>current_row — noise_value.</em> We do same for other 3 sides also.</p>
+<p>Finding the real position of text is another problem. Because on real time, image can consists lot of noise and there is always a chance of finding the false shapes. To handle this I have wrote some formula. Here I set the some pixel values to be noise and neglect them. Then we keep checking from the top of the image. Whenever we find the foreground pixels more than the noise value, we crop the image from the position <em>current_row - noise_value.</em> We do same for other 3 sides also.</p>
 <!-- /wp:paragraph -->
  
 <!-- wp:image -->

@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "CNN with Keras: Beginner Guide to Convolutional Neural Networks for Image Classification"
+title: "Intro to Convolutional Neural Networks (CNN) with Keras"
 date: 2022-09-18 01:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -18,8 +18,8 @@ tags:
   - "Deep learning"
   - "Conv2D"
   - "MaxPooling2D"
-description: "A beginner-friendly guide to CNN with Keras for image classification, covering convolution layers, pooling, padding, dropout, flatten, dense layers, data loading, augmentation, training, and overfitting."
-excerpt: "Learn the basics of Convolutional Neural Networks with Keras, including Conv2D, MaxPooling2D, Dropout, Flatten, Dense layers, image preprocessing, training, and overfitting prevention."
+description: "Learn CNN basics in Keras for image classification: Conv2D, pooling, dropout, image augmentation, and overfitting."
+excerpt: "Learn CNN basics in Keras for image classification: Conv2D, pooling, dropout, image augmentation, and overfitting."
 header:
   teaser: assets/cnn/2dconv.gif
   og_image: assets/cnn/2dconv.gif
@@ -211,11 +211,11 @@ Common padding types are:
 
 Here is a simple visualization of a CNN idea:
 
-![]({{site.url}}/assets/cnn/simple.png)
+![CNN Visualization: simple]({{site.url}}/assets/cnn/simple.png)
 
 CNN layers manipulate images using kernels and learn useful patterns from them.
 
-![]({{site.url}}/assets/cnn/conv out.png)
+![CNN Visualization: convolution]({{site.url}}/assets/cnn/conv%20out.png)
 
 ## What Happens Inside a Convolution Layer?
 
@@ -223,23 +223,23 @@ A convolution layer applies filters over an image. Each filter slides over the i
 
 For a grayscale image, convolution can be visualized like this:
 
-![]({{site.url}}/assets/cnn/2dconv.gif)
+![What Happens Inside a Convolution Layer?: 2D convolution]({{site.url}}/assets/cnn/2dconv.gif)
 
 <center>Inside a grayscale image convolution</center>
 
 For an RGB image, the convolution happens across multiple channels.
 
-![]({{site.url}}/assets/cnn/3dconv.gif)
+![What Happens Inside a Convolution Layer?: 3D convolution]({{site.url}}/assets/cnn/3dconv.gif)
 
-![]({{site.url}}/assets/cnn/sum.gif)
+![What Happens Inside a Convolution Layer?: sum]({{site.url}}/assets/cnn/sum.gif)
 
-![]({{site.url}}/assets/cnn/bias.gif)
+![What Happens Inside a Convolution Layer?: bias]({{site.url}}/assets/cnn/bias.gif)
 
 <center>Inside an RGB image convolution</center>
 
 Padding adds extra pixels around the image border.
 
-![]({{site.url}}/assets/cnn/padding.gif)
+![What Happens Inside a Convolution Layer?: padding]({{site.url}}/assets/cnn/padding.gif)
 
 <center>Padding of pixels</center>
 
@@ -309,11 +309,11 @@ It keeps the maximum value from a small window.
 
 For example, a `2 x 2` max pooling operation reduces the height and width by half.
 
-![]({{site.url}}/assets/cnn/stride.gif)
+![Max Pooling Layer: stride]({{site.url}}/assets/cnn/stride.gif)
 
 <center>Pooling window movement</center>
 
-![]({{site.url}}/assets/cnn/maxpool.gif)
+![Max Pooling Layer: maxpool]({{site.url}}/assets/cnn/maxpool.gif)
 
 <center>Max pooling example</center>
 

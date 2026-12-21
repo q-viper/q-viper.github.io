@@ -13,6 +13,7 @@ tags:
   - computer vision
   - crowd counting
   - people counting
+description: "Introduction to crowd counting datasets and density estimation concepts from my Udacity Secure and Private AI Challenge work."
 ---
  
 **Contents**
@@ -61,7 +62,7 @@ tags:
 <!-- /wp:paragraph -->
  
 <!-- wp:list -->
-<ul><li><a href="http://pascal.inrialpes.fr/data/human/" rel="noreferrer noopener" target="_blank">INRIA Person datasets</a></li><li><a href="http://personal.ie.cuhk.edu.hk/~ccloy/downloads_mall_dataset.html" rel="noreferrer noopener" target="_blank">Mall Dataset</a></li><li><a href="http://www.vision.caltech.edu/Image_Datasets/CaltechPedestrians/" rel="noreferrer noopener" target="_blank">Caltech Pedestrian Dataset</a></li><li><a href="https://svip-lab.github.io/datasets.html" rel="noreferrer noopener" target="_blank">ShanghaiTech Dataset</a></li><li><a href="http://www.ee.cuhk.edu.hk/~xgwang/datasets.html" rel="noreferrer noopener" target="_blank">World Expo Dataset</a></li><li><a href="http://www.ee.cuhk.edu.hk/~xgwang/grandcentral.html" rel="noreferrer noopener" target="_blank">Grand Central Station Dataset</a></li><li><a href="https://www.crcv.ucf.edu/data/ucf-cc-50/" rel="noreferrer noopener" target="_blank">UCF CC 50</a></li><li><a href="https://www.crcv.ucf.edu/data/ucf-qnrf/" rel="noreferrer noopener" target="_blank">UCF-QNRF — A Large Crowd Counting Data Set</a></li></ul>
+<ul><li><a href="http://pascal.inrialpes.fr/data/human/" rel="noreferrer noopener" target="_blank">INRIA Person datasets</a></li><li><a href="http://personal.ie.cuhk.edu.hk/~ccloy/downloads_mall_dataset.html" rel="noreferrer noopener" target="_blank">Mall Dataset</a></li><li><a href="http://www.vision.caltech.edu/Image_Datasets/CaltechPedestrians/" rel="noreferrer noopener" target="_blank">Caltech Pedestrian Dataset</a></li><li><a href="https://svip-lab.github.io/datasets.html" rel="noreferrer noopener" target="_blank">ShanghaiTech Dataset</a></li><li><a href="http://www.ee.cuhk.edu.hk/~xgwang/datasets.html" rel="noreferrer noopener" target="_blank">World Expo Dataset</a></li><li><a href="http://www.ee.cuhk.edu.hk/~xgwang/grandcentral.html" rel="noreferrer noopener" target="_blank">Grand Central Station Dataset</a></li><li><a href="https://www.crcv.ucf.edu/data/ucf-cc-50/" rel="noreferrer noopener" target="_blank">UCF CC 50</a></li><li><a href="https://www.crcv.ucf.edu/data/ucf-qnrf/" rel="noreferrer noopener" target="_blank">UCF-QNRF: A Large Crowd Counting Data Set</a></li></ul>
 <!-- /wp:list -->
  
 <!-- wp:heading {"level":4} -->
@@ -201,7 +202,7 @@ tags:
 <!-- /wp:image -->
  
 <!-- wp:heading {"level":4} -->
-<h4><strong>* UCF-QNRF — A Large Crowd Counting Data&nbsp;Set:</strong></h4>
+<h4><strong>* UCF-QNRF: A Large Crowd Counting Data&nbsp;Set:</strong></h4>
 <!-- /wp:heading -->
  
 <!-- wp:list -->

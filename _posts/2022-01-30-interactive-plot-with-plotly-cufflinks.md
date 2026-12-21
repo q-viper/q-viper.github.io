@@ -9,8 +9,8 @@ tags:
     - plotly
 header:
   teaser: assets/plotly/map2.png
+description: "Create quick interactive charts from pandas DataFrames using Plotly and Cufflinks."
 ---
-# Plotting High Quality Plots in Python with Plotly and Clufflinks
 
 ## Interactive Plot
 This blog contains static images and is not rendering interactive plots thus I request you to visit [mine this interactive blog.]({{site.url}}/html_posts/interactive_plot_with_plotly).

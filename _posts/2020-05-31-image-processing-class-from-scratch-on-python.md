@@ -12,6 +12,7 @@ categories:
   - Programming
 tags:
   - image processing
+description: "Build a custom ImageProcessing class in Python from scratch covering reading, color conversion, and image convolution."
 ---
  
 **Contents**
@@ -32,7 +33,7 @@ What will you do when you suddenly think about `Convolutional Neural Networks fr
 * Converting an image into Grayscale from RGB.
 * Convolution of an image using different kernels.
  
-# 2 Steps
+## 2 Steps
 * Initializing a `ImageProcessing` class.
 * Adding a read method
 * Adding a show method

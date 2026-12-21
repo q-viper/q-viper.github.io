@@ -11,13 +11,13 @@ tags:
   - web development
 header:
   teaser: https://repository-images.githubusercontent.com/274089435/bf85af80-bc4b-11ea-95ba-a636ebf52ceb
+description: "Part 2 on dstack.ai: push and pull ML models from the CLI and serve interactive machine learning apps."
 ---
-# Building Machine Learning Apps Faster With dstack.ai
 Happy New Year everyone!
 
 This is the second part of the blog I am writing while exploring `dstack`. In this part, I will focus on an exciting feature offered by dstack which allows you to push and pull ML models from your command line interface, and share it with colleagues or other trusted people using permission management features. 
 
-If you are new to dstack, then you can read my previous blog where I introduce dstack by building a simple data app. [blog]({{site.url}}/2020/12/26/exploring-dstack-for-building-data-apps-faster/) or [the documentation](https://docs.dstack.ai/concepts/ml-models).
+If you are new to dstack, then you can read my previous blog where I introduce dstack by building a simple data app. [blog]({{site.url}}/2020/12/25/exploring-dstack-for-building-data-apps-faster/) or [the documentation](https://docs.dstack.ai/concepts/ml-models).
 
 You find the following when you go to dstack’s documentation:
 >`dstack` decouples the development of applications from the development of ML models by offering an ML registry. This way, one can develop ML models, push them to the registry, and then later pull these models from applications.
@@ -223,18 +223,18 @@ If you reached this line then please leave some comments so that I can improve m
 
 ### Why not read more?
 * [Gesture Based Visually Writing System Using OpenCV and Python]({{site.url}}/2020/08/01/gesture-based-visually-writing-system-using-opencv-and-python/)
-* [Gesture Based Visually Writing System: Adding Visual User Interface]({{site.url}}/2020/08/11/gesture-based-visually-writing-system-make-a-visual-user-interface/)
+* [Gesture Based Visually Writing System: Adding Visual User Interface]({{site.url}}/2020/08/10/gesture-based-visually-writing-system-make-a-visual-user-interface/)
 * [Gesture Based Visually Writing System: Adding Virtual Animationn, New Mode and New VUI]({{site.url}}/2020/08/14/gesture-based-visually-writing-system-adding-virtual-animation-new-mode-and-new-vui/)
-* [Gesture Based Visually Writing System: Add Slider, More Colors and Optimized OOP code]({{site.url}}/2020/08/21/gesture-based-visually-writing-system-add-slider-more-colors-and-optimized-code/)
-* [Gesture Based Visually Writing System: A Web App]({{site.url}}/2020/08/29/gesture-based-visually-writing-system-web-app/)
+* [Gesture Based Visually Writing System: Add Slider, More Colors and Optimized OOP code]({{site.url}}/2020/08/20/gesture-based-visually-writing-system-add-slider-more-colors-and-optimized-code/)
+* [Gesture Based Visually Writing System: A Web App]({{site.url}}/2020/08/28/gesture-based-visually-writing-system-web-app/)
 * [Contour Based Game: Break The Bricks]({{site.url}}/2020/08/16/contour-based-game-break-the-bricks/)
 * [Linear Regression from Scratch]({{site.url}}/2020/08/07/writing-a-linear-regression-class-from-scratch-using-python/)
 * [Writing Popular ML Optimizers from Scratch]({{site.url}}/2020/06/05/writing-popular-machine-learning-optimizers-from-scratch-on-python/)
-* [Feed Forward Neural Network from Scratch]({{site.url}}/2020/05/30/writing-a-deep-neural-network-from-scratch-on-python/)
+* [Feed Forward Neural Network from Scratch]({{site.url}}/2020/05/29/writing-a-deep-neural-network-from-scratch-on-python/)
 * [Convolutional Neural Networks from Scratch]({{site.url}}/2020/06/05/convolutional-neural-networks-from-scratch-on-python/)
-* [Writing a Simple Image Processing Class from Scratch]({{site.url}}/2020/05/30/image-processing-class-from-scratch-on-python/)
+* [Writing a Simple Image Processing Class from Scratch]({{site.url}}/2020/05/29/image-processing-class-from-scratch-on-python/)
 * [Deploying a RASA Chatbot on Android using Unity3d]({{site.url}}/2020/08/04/deploying-a-simple-rasa-chatbot-on-unity3d-project-to-make-a-chatbot-for-android-devices/)
-* [Naive Bayes for text classifications: Scratch to Framework]({{site.url}}/2020/03/04/text-classification-using-naive-bayes-scratch-to-the-framework/)
+* [Naive Bayes for text classifications: Scratch to Framework]({{site.url}}/2020/03/03/text-classification-using-naive-bayes-scratch-to-the-framework/)
 * [Simple OCR for Devanagari Handwritten Text]({{site.url}}/2020/02/25/building-ocr-for-devanagari-handwritten-character/)
 
 

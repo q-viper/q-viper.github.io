@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "MySQL Prepared Statements: Beginner Guide with Dynamic Queries and Stored Procedures"
+title: "MySQL Prepared Statements and Dynamic Queries Guide"
 date: 2022-09-04 01:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -15,8 +15,8 @@ tags:
   - "Stored procedures"
   - "SQL injection"
   - "Database tutorial"
-description: "A beginner-friendly guide to MySQL prepared statements, including parameterized queries, dynamic SQL, PREPARE, EXECUTE, DEALLOCATE PREPARE, and stored procedure examples."
-excerpt: "Learn how MySQL prepared statements work, why they are useful, how to use dynamic query values safely, and how to combine prepared statements with stored procedures."
+description: "Learn how MySQL prepared statements work with PREPARE, EXECUTE, dynamic SQL parameters, and stored procedures."
+excerpt: "Learn how MySQL prepared statements work with PREPARE, EXECUTE, dynamic SQL parameters, and stored procedures."
 header:
   teaser: assets/mysql/p2.png
   og_image: assets/mysql/p2.png
@@ -170,7 +170,7 @@ DEALLOCATE PREPARE pstmt;
 
 Result:
 
-![]({{site.url}}/assets/mysql/p1.png)
+![Basic Prepared Statement Example figure]({{site.url}}/assets/mysql/p1.png)
 
 Here, the SQL query is prepared first. Then the value `female` is passed during execution.
 
@@ -222,7 +222,7 @@ DEALLOCATE PREPARE pstmt;
 
 Result:
 
-![]({{site.url}}/assets/mysql/p2.png)
+![Dynamic Query with Table Name figure]({{site.url}}/assets/mysql/p2.png)
 
 This works because we created the SQL query string first and then prepared it.
 
@@ -269,7 +269,7 @@ DEALLOCATE PREPARE pstmt;
 
 Result:
 
-![]({{site.url}}/assets/mysql/p3.png)
+![Dynamic Query with Column Name figure]({{site.url}}/assets/mysql/p3.png)
 
 Here, the column name is dynamic and the gender value is passed as a prepared parameter.
 
@@ -438,7 +438,7 @@ CALL query_runner('teacher', '*', 'age', '<', '50');
 
 Result:
 
-![]({{site.url}}/assets/mysql/p4.png)
+![Prepared Statements and Stored Procedures figure]({{site.url}}/assets/mysql/p4.png)
 
 This procedure lets us dynamically choose:
 

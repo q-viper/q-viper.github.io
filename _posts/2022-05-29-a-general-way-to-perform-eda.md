@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "A General Way to Perform Exploratory Data Analysis in Python with pandas, seaborn, Plotly, and Statistics"
+title: "Exploratory Data Analysis in Python: A Practical Guide"
 date: 2022-05-29 09:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -17,8 +17,8 @@ tags:
   - "Statistics"
   - "IoT Data"
   - "Data Visualization"
-description: "A beginner-friendly guide to performing exploratory data analysis in Python using pandas, seaborn, Plotly, descriptive statistics, correlation analysis, sampling, hypothesis testing, and automated EDA tools."
-excerpt: "Learn a practical step-by-step way to perform EDA in Python. This tutorial covers data loading, data checks, cleaning, descriptive analysis, distributions, outliers, correlations, sampling, ANOVA, VIF, and automated EDA tools."
+description: "Step-by-step exploratory data analysis in Python using pandas, seaborn, Plotly, statistics, and correlation checks."
+excerpt: "Step-by-step exploratory data analysis in Python using pandas, seaborn, Plotly, statistics, and correlation checks."
 header:
   teaser: assets/general_eda/output_101_1.png
   og_image: assets/general_eda/output_101_1.png
@@ -395,7 +395,7 @@ fig.show()
 
 Original output:
 
-![]({{site.url}}/assets/general_eda/pie1.png)
+![Number of Observations by Device: pie1]({{site.url}}/assets/general_eda/pie1.png)
 
 ### Insight
 
@@ -479,7 +479,7 @@ fig.show()
 
 Original Plotly output:
 
-![]({{site.url}}/assets/general_eda/hist1.png)
+![Distribution of a Single Column: hist1]({{site.url}}/assets/general_eda/hist1.png)
 
 With seaborn:
 
@@ -619,7 +619,7 @@ plt.show()
 
 Original Plotly output:
 
-![]({{site.url}}/assets/general_eda/box1.png)
+![Box Plot for Overall Data: box1]({{site.url}}/assets/general_eda/box1.png)
 
 Box plots help us see:
 
@@ -658,11 +658,11 @@ for device in df["device_name"].unique():
 
 Original outputs:
 
-![]({{site.url}}/assets/general_eda/box2.png)
+![Group-Wise Descriptive Analysis: box2]({{site.url}}/assets/general_eda/box2.png)
 
-![]({{site.url}}/assets/general_eda/box3.png)
+![Group-Wise Descriptive Analysis: box3]({{site.url}}/assets/general_eda/box3.png)
 
-![]({{site.url}}/assets/general_eda/box4.png)
+![Group-Wise Descriptive Analysis: box4]({{site.url}}/assets/general_eda/box4.png)
 
 ## Finding Outliers
 
@@ -737,7 +737,7 @@ plt.show()
 
 Original output:
 
-![]({{site.url}}/assets/general_eda/cor1.png)
+![Correlation Analysis: cor1]({{site.url}}/assets/general_eda/cor1.png)
 
 ### Overall Correlation Insights
 
@@ -773,11 +773,11 @@ for device in df["device_name"].unique():
 
 Original outputs:
 
-![]({{site.url}}/assets/general_eda/cor2.png)
+![Correlation by Device: cor2]({{site.url}}/assets/general_eda/cor2.png)
 
-![]({{site.url}}/assets/general_eda/cor3.png)
+![Correlation by Device: cor3]({{site.url}}/assets/general_eda/cor3.png)
 
-![]({{site.url}}/assets/general_eda/cor4.png)
+![Correlation by Device: cor4]({{site.url}}/assets/general_eda/cor4.png)
 
 ### Device-Level Correlation Insights
 
@@ -994,7 +994,7 @@ The coefficient ranges from -1 to 1.
 
 Pearson correlation formula:
 
-![](https://wikimedia.org/api/rest_v1/media/math/render/svg/0a96c914bb811b84698b4d4118794cf4c8167ca7)
+![Pearson Correlation figure](https://wikimedia.org/api/rest_v1/media/math/render/svg/0a96c914bb811b84698b4d4118794cf4c8167ca7)
 
 *From Wikipedia*
 
@@ -1006,7 +1006,7 @@ Spearman correlation measures monotonic relationship. It is useful when the rela
 
 Spearman formula:
 
-![](https://wikimedia.org/api/rest_v1/media/math/render/svg/ee94267b983c2f16be1d3c61556e264762d5cba9)
+![Spearman Correlation figure](https://wikimedia.org/api/rest_v1/media/math/render/svg/ee94267b983c2f16be1d3c61556e264762d5cba9)
 
 *From Wikipedia*
 
@@ -1077,7 +1077,7 @@ A common interpretation is:
 
 VIF formula uses R2 from regressing one feature against the other features.
 
-![](https://miro.medium.com/max/223/1*kh_lcXAhwdfRarDKkpsSBg.png)
+![Variance Inflation Factor: 1*kh lcXAhwdfRarDKkpsSBg](https://miro.medium.com/max/223/1*kh_lcXAhwdfRarDKkpsSBg.png)
 
 ## Calculate VIF Manually
 

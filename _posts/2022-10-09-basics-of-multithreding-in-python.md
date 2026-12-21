@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Basics of Multithreading in Python: Threading, ThreadPoolExecutor, Locks, Queues, and Joblib"
+title: "Basics of Multithreading in Python: Threading & Joblib"
 date: 2022-10-09 01:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -17,8 +17,8 @@ tags:
   - "Concurrency"
   - "I/O bound"
   - "Multiprocessing"
-description: "A beginner-friendly tutorial on multithreading in Python using threading, ThreadPoolExecutor, locks, queues, and Joblib, with examples for I/O-bound tasks."
-excerpt: "Learn the basics of multithreading in Python, when to use threads, how the threading module works, how to use locks and queues, and how Joblib can simplify parallel tasks."
+description: "Learn Python multithreading for I/O-bound tasks using threading, ThreadPoolExecutor, locks, queues, and Joblib."
+excerpt: "Learn Python multithreading for I/O-bound tasks using threading, ThreadPoolExecutor, locks, queues, and Joblib."
 header:
   teaser: assets/python/threading.png
   og_image: assets/python/threading.png

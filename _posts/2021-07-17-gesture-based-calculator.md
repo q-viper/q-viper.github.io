@@ -10,9 +10,9 @@ tags:
   - Image Processing
 header:
   teaser: assets/gesture-calculator/thumbnail.png
+description: "Day 7 of #7DaysOfComputerVisionProjects: build a gesture-controlled calculator with OpenCV and MediaPipe."
 ---
 
-# Gesture Based Calculator
 Hello and welcome everyone to our last project on the #7DaysOfComputerVisionProjects series where we did some cool computer vision projects using image processing and opensource tools. Here in this project, we will build a calculator and we will control it by moving our fingers in front of the camera. We will make a simple UI for selecting operators like +, -, * and so on. The calculator will be very basic one so lets get into the first part.
 
 This blog is the part of the series [#7DaysOfComputerVisionProjects](https://www.youtube.com/playlist?list=PLUqDn7JaCwaTbqegRNfRZmBZSxiTtL8bE). Links to the blogs and videos of each projects are:

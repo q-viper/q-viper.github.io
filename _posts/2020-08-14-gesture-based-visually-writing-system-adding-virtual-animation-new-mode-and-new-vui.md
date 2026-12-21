@@ -13,6 +13,7 @@ tags:
   - gesture recognition
   - opencv
   - python computer vision
+description: "Part 3: Upgrade the OpenCV air-writing project with virtual animations, drawing modes, and an improved visual UI."
 ---
 **Contents**
 * TOC
@@ -42,7 +43,7 @@ This blog will be divided on to 3 parts. Simple to harder.
 Before anything, I recommend you to view previous 2 parts from the beginning to make it easier to understand here. 
 
 * [Gesture Based Visually Writing System Using OpenCV and Python]({{site.url}}/2020/08/01/gesture-based-visually-writing-system-using-opencv-and-python/)
-* [Gesture Based Visually Writing System: Adding Visual User Interface]({{site.url}}/2020/08/11/gesture-based-visually-writing-system-make-a-visual-user-interface/)
+* [Gesture Based Visually Writing System: Adding Visual User Interface]({{site.url}}/2020/08/10/gesture-based-visually-writing-system-make-a-visual-user-interface/)
 
 Also while begining this blog, I only had idea on the mind so there is not much chance of being this system best but I will try to make it work. I have not proceeded to do codes yet but will figure out the ways later.
 
@@ -895,11 +896,11 @@ I will try to solve shortcomings on next time. But I am interested to make this 
 ### Why not read more?
 * [Deploying a RASA Chatbot on Android using Unity3d]({{site.url}}/2020/08/04/deploying-a-simple-rasa-chatbot-on-unity3d-project-to-make-a-chatbot-for-android-devices/)
 * [Gesture Based Visually Writing System Using OpenCV and Python]({{site.url}}/2020/08/01/gesture-based-visually-writing-system-using-opencv-and-python/)
-* [Logistic Regression from Scratch]({{site.url}}/2020/08/11/writing-a-logistic-regression-class-from-scratch/)
+* [Logistic Regression from Scratch]({{site.url}}/2020/08/10/writing-a-logistic-regression-class-from-scratch/)
 * [Linear Regression from Scratch]({{site.url}}/2020/08/07/writing-a-linear-regression-class-from-scratch-using-python/)
 * [Writing Popular ML Optimizers from Scratch]({{site.url}}/2020/06/05/writing-popular-machine-learning-optimizers-from-scratch-on-python/)
-* [Feed Forward Neural Network from Scratch]({{site.url}}/2020/05/30/writing-a-deep-neural-network-from-scratch-on-python/)
+* [Feed Forward Neural Network from Scratch]({{site.url}}/2020/05/29/writing-a-deep-neural-network-from-scratch-on-python/)
 * [Convolutional Neural Networks from Scratch]({{site.url}}/2020/06/05/convolutional-neural-networks-from-scratch-on-python/)
-* [Writing a Simple Image Processing Class from Scratch]({{site.url}}/2020/05/30/image-processing-class-from-scratch-on-python/)
-* [Naive Bayes for text classifications: Scratch to Framework]({{site.url}}/2020/03/04/text-classification-using-naive-bayes-scratch-to-the-framework/)
+* [Writing a Simple Image Processing Class from Scratch]({{site.url}}/2020/05/29/image-processing-class-from-scratch-on-python/)
+* [Naive Bayes for text classifications: Scratch to Framework]({{site.url}}/2020/03/03/text-classification-using-naive-bayes-scratch-to-the-framework/)
 * [Simple OCR for Devanagari Handwritten Text]({{site.url}}/2020/02/25/building-ocr-for-devanagari-handwritten-character/)

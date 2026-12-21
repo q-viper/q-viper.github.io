@@ -7,6 +7,7 @@ categories:
 tags:
     - mysql
     - triggers
+description: "Learn how MySQL BEFORE and AFTER row triggers work on INSERT, UPDATE, and DELETE events."
 ---
 
 ## Triggers in SQL
@@ -125,7 +126,7 @@ INSERT into Student.student_bio(`name`, class, age) values('Diwo', 5, 15), ('Ben
 
 3. Now see the data of `student_logs`
 
-![]({{site.url}}/assets/mysql/before_insert1.png)
+![Alert Before Insert: before insert1]({{site.url}}/assets/mysql/before_insert1.png)
 
 ### Alert Before Update
 
@@ -155,7 +156,7 @@ if old.age<new.age then set new.age=(old.age+new.age)/2;
 update student.student_bio set age =10 where class=5; 
 ```
 
-![]({{site.url}}/assets/mysql/update_before1.png)
+![Alert Before Update: update before1]({{site.url}}/assets/mysql/update_before1.png)
 
 3. Again, update `student_bio` as:
 
@@ -163,7 +164,7 @@ update student.student_bio set age =10 where class=5;
 update student.student_bio set age =20 where class=5; 
 ```
 
-![]({{site.url}}/assets/mysql/update_before2.png)
+![Alert Before Update: update before2]({{site.url}}/assets/mysql/update_before2.png)
 
 
 In first update, the condition was False so the age was not changed. But in the second update, the condition is True and thus the age was set to average of two.

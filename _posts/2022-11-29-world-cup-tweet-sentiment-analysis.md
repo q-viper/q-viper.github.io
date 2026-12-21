@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "World Cup Tweet Sentiment Analysis in Python with Tweepy and TextBlob"
+title: "World Cup Tweet Sentiment Analysis in Python"
 date: 2022-11-22 09:29:17 +0100
 last_modified_at: 2026-06-16
 categories:
@@ -16,8 +16,8 @@ tags:
   - "TextBlob"
   - "Twitter data"
   - "NLP"
-description: "A beginner-friendly Python tutorial for World Cup tweet sentiment analysis using Tweepy, TextBlob, pandas, and matplotlib."
-excerpt: "Learn how to collect World Cup tweets with Tweepy, clean tweet text, classify sentiment with TextBlob, and visualize sentiment patterns in Python."
+description: "Collect World Cup tweets with Tweepy, clean tweet text, and classify sentiment with TextBlob and matplotlib."
+excerpt: "Collect World Cup tweets with Tweepy, clean tweet text, and classify sentiment with TextBlob and matplotlib."
 header:
   teaser: /assets/twitter_bot/output_24_0.png
   og_image: /assets/twitter_bot/output_24_0.png
@@ -504,7 +504,7 @@ This plot gives a rough idea of how sentiment is distributed across different ho
 
 A good next step is to create a WordCloud from the tweet text. I wrote a separate post for that:
 
-* [WordCloud in Python: Text Analysis and Twitter Data Visualization](/python/project/data%20visualization/wordcloud-python-text-analysis-twitter/)
+* [WordCloud in Python: Text Analysis and Twitter Data Visualization]({{site.url}}/2022/12/06/text-analysis-with-word-cloud-in-python/)
 
 A WordCloud can help us quickly see which words appear most often in the World Cup tweet dataset.
 

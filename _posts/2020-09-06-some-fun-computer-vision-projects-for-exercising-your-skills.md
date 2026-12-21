@@ -17,6 +17,7 @@ tags:
   - ocr
   - projects
   - web development
+description: "Practical computer vision project ideas to sharpen your OpenCV and deep learning skills."
 ---
 **Contents**
 * TOC
@@ -58,10 +59,10 @@ The system I wrote by publish this day has very little features. You can do anyt
 ## Contour Based Writing
 This is the system where I have been working since month. I have started from a simple idea and then features and then the deployment on the latest version. View them serially so that you can learn how an idea was implemented onto the system.
 * [Gesture Based Visually Writing System Using OpenCV and Python]({{site.url}}/2020/08/01/gesture-based-visually-writing-system-using-opencv-and-python/)
-* [Gesture Based Visually Writing System: Adding Visual User Interface]({{site.url}}/2020/08/11/gesture-based-visually-writing-system-make-a-visual-user-interface/)
+* [Gesture Based Visually Writing System: Adding Visual User Interface]({{site.url}}/2020/08/10/gesture-based-visually-writing-system-make-a-visual-user-interface/)
 * [Gesture Based Visually Writing System: Adding Virtual Animationn, New Mode and New VUI]({{site.url}}/2020/08/14/gesture-based-visually-writing-system-adding-virtual-animation-new-mode-and-new-vui/)
-* [Gesture Based Visually Writing System: Add Slider, More Colors and Optimized OOP code]({{site.url}}/2020/08/21/gesture-based-visually-writing-system-add-slider-more-colors-and-optimized-code/)
-* [Gesture Based Visually Writing System: A Web App]({{site.url}}/2020/08/29/gesture-based-visually-writing-system-web-app/)
+* [Gesture Based Visually Writing System: Add Slider, More Colors and Optimized OOP code]({{site.url}}/2020/08/20/gesture-based-visually-writing-system-add-slider-more-colors-and-optimized-code/)
+* [Gesture Based Visually Writing System: A Web App]({{site.url}}/2020/08/28/gesture-based-visually-writing-system-web-app/)
 
 ### What next?
 * Try to add a different mode, a write and a draw. 
@@ -91,7 +92,7 @@ This is just an idea I am presenting and I have also started to work on this one
 * user can view, save this filtered image.
 
 Customized filters means we can use any real values on the filter. And filter shape can also vary. If you are new to convolution or want to learn more about it then please follow my blogpost where I described how can one make a simple image processing class to perform convolution and other stuffs.
-* [Writing a Simple Image Processing Class from Scratch]({{site.url}}/2020/05/30/image-processing-class-from-scratch-on-python/)
+* [Writing a Simple Image Processing Class from Scratch]({{site.url}}/2020/05/29/image-processing-class-from-scratch-on-python/)
 
 Deploying this system on phone might be a great attraction. 
 
@@ -137,7 +138,7 @@ The ideas comes and I can not sleep but when I start to code it, pain starts. I 
 ## Contour Based Image Editor
 Image Editor using Contour? Yes if I can write something using contour, if I can play games using it, if can make a file system using it then why not image editor? For initial stage I am assumming that image is read by default. But for further improvement, [Contour Based File System](#Contour-Based-File-System) will be useful.
 * Initial modes are: crop, move, paint.
-* Prepare VUI Just like [Contour Based Method]()
+* Prepare VUI Just like [Contour Based Method](/2020/08/01/gesture-based-visually-writing-system-using-opencv-and-python/)
 * Initially make a mode ROI on frame where we will use Gestures to change mode. 
     * Scissor like hand for crop pointer.
     * Rock like hand to move pointer above image.
@@ -160,18 +161,18 @@ Thank you very much for reading this blog and I hope to get feedbacks. Find me o
 
 ### Why not read more?
 * [Gesture Based Visually Writing System Using OpenCV and Python]({{site.url}}/2020/08/01/gesture-based-visually-writing-system-using-opencv-and-python/)
-* [Gesture Based Visually Writing System: Adding Visual User Interface]({{site.url}}/2020/08/11/gesture-based-visually-writing-system-make-a-visual-user-interface/)
+* [Gesture Based Visually Writing System: Adding Visual User Interface]({{site.url}}/2020/08/10/gesture-based-visually-writing-system-make-a-visual-user-interface/)
 * [Gesture Based Visually Writing System: Adding Virtual Animationn, New Mode and New VUI]({{site.url}}/2020/08/14/gesture-based-visually-writing-system-adding-virtual-animation-new-mode-and-new-vui/)
-* [Gesture Based Visually Writing System: Add Slider, More Colors and Optimized OOP code]({{site.url}}/2020/08/21/gesture-based-visually-writing-system-add-slider-more-colors-and-optimized-code/)
-* [Gesture Based Visually Writing System: A Web App]({{site.url}}/2020/08/29/gesture-based-visually-writing-system-web-app/)
+* [Gesture Based Visually Writing System: Add Slider, More Colors and Optimized OOP code]({{site.url}}/2020/08/20/gesture-based-visually-writing-system-add-slider-more-colors-and-optimized-code/)
+* [Gesture Based Visually Writing System: A Web App]({{site.url}}/2020/08/28/gesture-based-visually-writing-system-web-app/)
 * [Contour Based Game: Break The Bricks]({{site.url}}/2020/08/16/contour-based-game-break-the-bricks/)
 * [Linear Regression from Scratch]({{site.url}}/2020/08/07/writing-a-linear-regression-class-from-scratch-using-python/)
 * [Writing Popular ML Optimizers from Scratch]({{site.url}}/2020/06/05/writing-popular-machine-learning-optimizers-from-scratch-on-python/)
-* [Feed Forward Neural Network from Scratch]({{site.url}}/2020/05/30/writing-a-deep-neural-network-from-scratch-on-python/)
+* [Feed Forward Neural Network from Scratch]({{site.url}}/2020/05/29/writing-a-deep-neural-network-from-scratch-on-python/)
 * [Convolutional Neural Networks from Scratch]({{site.url}}/2020/06/05/convolutional-neural-networks-from-scratch-on-python/)
-* [Writing a Simple Image Processing Class from Scratch]({{site.url}}/2020/05/30/image-processing-class-from-scratch-on-python/)
+* [Writing a Simple Image Processing Class from Scratch]({{site.url}}/2020/05/29/image-processing-class-from-scratch-on-python/)
 * [Deploying a RASA Chatbot on Android using Unity3d]({{site.url}}/2020/08/04/deploying-a-simple-rasa-chatbot-on-unity3d-project-to-make-a-chatbot-for-android-devices/)
-* [Naive Bayes for text classifications: Scratch to Framework]({{site.url}}/2020/03/04/text-classification-using-naive-bayes-scratch-to-the-framework/)
+* [Naive Bayes for text classifications: Scratch to Framework]({{site.url}}/2020/03/03/text-classification-using-naive-bayes-scratch-to-the-framework/)
 * [Simple OCR for Devanagari Handwritten Text]({{site.url}}/2020/02/25/building-ocr-for-devanagari-handwritten-character/)
 
 

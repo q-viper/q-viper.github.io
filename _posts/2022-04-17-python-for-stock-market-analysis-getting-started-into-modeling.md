@@ -12,6 +12,7 @@ tags:
     - plotly
 header:
   teaser: assets/timeseries_analysis/modeling/output_50_0.png
+description: "Part 5 of Stock Market Analysis in Python: fit and evaluate ARIMA time-series models on stock prices."
 ---
 
 

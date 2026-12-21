@@ -14,6 +14,7 @@ tags:
   - unity asset store
   - unity learning
   - unity student partner
+description: "How to access Unity Learn Premium free resources to start learning 3D and AI game development."
 ---
 <!-- wp:paragraph -->
 <p> Due to current global threat of  COVID-19, unity is providing free access to all the contents of Unity Learn platform. And as a life long learner, I am writing this article so that it might help others who wants to learn Game Development but don't know where to start. And good news here is, with premium learning we can have lot of awesome assets for free.</p>

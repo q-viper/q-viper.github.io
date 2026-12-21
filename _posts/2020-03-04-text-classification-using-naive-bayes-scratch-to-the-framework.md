@@ -12,6 +12,7 @@ tags:
   - naive bayes
   - spam classification
   - text classification
+description: "Implement spam message text classification with Naive Bayes from scratch and compare it with standard frameworks."
 ---
 <!-- wp:paragraph -->
 <p>So this is not a blog for introduction to naive bayes but implementation way for spam message classification. I have also created a YouTube video for this topic which is available on the link below.</p>

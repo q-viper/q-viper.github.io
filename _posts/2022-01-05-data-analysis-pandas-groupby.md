@@ -11,9 +11,9 @@ tags:
   - groupby
 header:
   teaser: assets/groupby/output_21_0.png
+description: "Practical patterns for grouping, aggregating, and transforming DataFrames using pandas groupby."
 ---
 
-# Data Analysis and Importance of Groupby in Pandas but not Just pd.groupby
 This blog will be continously updated as I find new ways, tricks to make things work faster and easier.
 
 ## Updates

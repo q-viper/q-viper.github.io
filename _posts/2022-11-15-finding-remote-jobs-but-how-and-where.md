@@ -17,9 +17,9 @@ Finding remote jobs can be challenging: there are many opportunities, but findin
 
 Remote work became mainstream after COVID-19, and it offers several advantages:
 
-* Reduced commute time — save hours previously spent getting to and from the office.
-* Flexibility — choose where and when you work if the role allows it.
-* Better work-life fit — work from locations that minimize distractions and suit your routine.
+* **Reduced commute time:** save hours previously spent getting to and from the office.
+* **Flexibility:** choose where and when you work if the role allows it.
+* **Better work-life fit:** work from locations that minimize distractions and suit your routine.
 
 ## Prepare before applying
 
@@ -46,7 +46,7 @@ Tips for Upwork
 
 ### 2. Fiverr
 
-Fiverr is great for selling defined "gigs" — packages of services you can repeat. It works well for designers, writers, video editors, and other creators.
+Fiverr is great for selling defined "gigs", which are packages of services you can repeat. It works well for designers, writers, video editors, and other creators.
 
 ![Fiverr Logo]({{site.url}}/assets/freelancing/where_to/fiverr.png)
 
@@ -139,19 +139,19 @@ FlexJobs curates remote and flexible job listings; it is a paid service but is k
 Image from [Flexjobs.com](https://www.flexjobs.com/)
 
 Honorable mentions
-* Himalayas — job listings organized by company. ([himalayas.app](https://himalayas.app))
-* Outsourcely — good for web development, copywriting, support, and UI/UX work. ([outsourcely.com](https://www.outsourcely.com/))
-* Remote OK — aggregated remote listings. ([remoteok.com](https://remoteok.com/))
-* Remote.co — curated remote jobs and resources. ([remote.co](https://remote.co/))
+* **Himalayas:** job listings organized by company. ([himalayas.app](https://himalayas.app))
+* **Outsourcely:** good for web development, copywriting, support, and UI/UX work. ([outsourcely.com](https://www.outsourcely.com/))
+* **Remote OK:** aggregated remote listings. ([remoteok.com](https://remoteok.com/))
+* **Remote.co:** curated remote jobs and resources. ([remote.co](https://remote.co/))
 
 ## Final tips for remote job hunting
 
-* Tailor each application — one-size-fits-all cover letters rarely win.
+* **Tailor each application:** one-size-fits-all cover letters rarely win.
 * Keep your portfolio concise and evidence-based (links, case studies, screenshots).
 * Start small to build reviews on freelance platforms.
 * Network on LinkedIn and industry communities.
-* Be persistent — finding the right remote role takes time.
+* **Be persistent:** finding the right remote role takes time.
 
-## Conclusion
+## Wrapping Up
 
 Did you find this list helpful? Share your favorite remote job platforms in the comments or tell us where you found your remote role. Happy job hunting!

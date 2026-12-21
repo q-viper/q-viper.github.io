@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "OpenCV Image Processing in Python: Beginner Guide with Examples"
+title: "OpenCV Image Processing in Python: Practical Examples"
 date: 2022-09-25 01:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -19,11 +19,11 @@ tags:
   - "Haar cascade"
   - "Contours"
   - "Color tracking"
-description: "A beginner-friendly OpenCV image processing tutorial in Python covering image reading, color channels, transforms, masking, filtering, thresholding, edge detection, Hough transform, contours, Haar cascades, YOLO, and color tracking."
-excerpt: "Learn the basics of OpenCV image processing in Python with practical examples for reading images, color conversion, masking, filtering, edge detection, Hough transform, contours, face detection, YOLO, and color tracking."
+description: "Learn OpenCV in Python with examples for color channels, masking, filtering, edges, contours, and face detection."
+excerpt: "Learn OpenCV in Python with examples for color channels, masking, filtering, edges, contours, and face detection."
 header:
-  teaser: assets/intro_opencv/conv out.png
-  og_image: assets/intro_opencv/conv out.png
+  teaser: assets/intro_opencv/conv%20out.png
+  og_image: assets/intro_opencv/conv%20out.png
   image_description: "High-pass filtering output from an OpenCV image processing tutorial"
 toc: true
 toc_label: "OpenCV Image Processing"
@@ -541,7 +541,7 @@ This type of kernel can highlight changes between neighboring pixels.
 
 A high-pass filtering example:
 
-![High-pass filtering image]({{site.url}}/assets/intro_opencv/conv out.png)
+![High-pass filtering image]({{site.url}}/assets/intro_opencv/conv%20out.png)
 
 A convolution process example:
 

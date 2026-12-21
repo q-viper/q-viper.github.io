@@ -9,7 +9,7 @@ tags:
     - Computer Vision
 header:
   teaser: assets/cnn/aeout.png
-description: "A practical, beginner-friendly walkthrough implementing an auto-encoder from scratch in Python using a custom neural-network module and MNIST data."
+description: "Implement and train an auto-encoder from scratch in Python on MNIST data using a custom neural-network library."
 ---
  
 Auto-encoders from scratch build on the same neural network fundamentals I covered earlier. If you haven't already, see these prerequisite posts:
@@ -20,13 +20,13 @@ I also wrote about data encoding techniques such as [Run Length Encoding from Sc
 
 I started drafting this post in May 2020 but paused after completing the neural-network tutorials. In November 2022 I received a helpful reader email that motivated me to finish it.
 
-![]({{site.url}}/assets/cnn/aemail.png)
+![Reader email requesting the auto-encoder tutorial]({{site.url}}/assets/cnn/aemail.png)
 
 ## What is an auto-encoder?
 
 An auto-encoder is a neural network trained to reconstruct its input. It has two logical parts:
-* Encoder — compresses the input into a lower-dimensional representation (the bottleneck or latent vector).
-* Decoder — reconstructs the original input from that compressed representation.
+* **Encoder:** compresses the input into a lower-dimensional representation (the bottleneck or latent vector).
+* **Decoder:** reconstructs the original input from that compressed representation.
 
 The network learns an implicit "key" in its weights (the parameters) that maps inputs to compressed representations and back.
 
@@ -40,7 +40,7 @@ Auto-encoders are useful for several tasks:
 * Anomaly detection (anomalous inputs typically reconstruct poorly, producing higher loss).
 * Colorization or modality translation (e.g., grayscale → RGB using encoder/decoder pairs).
 
-A conceptual example: train an auto-encoder on a collection of high-resolution images so the encoder produces a compact code you can store and the decoder can later reconstruct the image. The model weights and architecture become critical — you must persist them to reconstruct images later.
+A conceptual example: train an auto-encoder on a collection of high-resolution images so the encoder produces a compact code you can store and the decoder can later reconstruct the image. The model weights and architecture become critical because you must persist them to reconstruct images later.
 
 ## Code (from my Quark library)
 
@@ -57,8 +57,6 @@ import matplotlib.pyplot as plt
 ```
 
 ### Load MNIST
-
-Note: corrected spelling from "minst" to "MNIST".
 
 ```python
 from keras.datasets import mnist
@@ -105,7 +103,7 @@ A typical model summary and training output looks like this:
 
     ...
 
-Note: accuracy in an auto-encoder is not a meaningful metric for pixel-wise reconstruction — focus on reconstruction loss (MSE) instead. You may also see a RuntimeWarning from the sigmoid implementation if very large inputs are passed to the exponential; proper weight initialization or using ReLU in hidden layers typically prevents extreme values.
+Note: accuracy in an auto-encoder is not a meaningful metric for pixel-wise reconstruction, so focus on reconstruction loss (MSE) instead. You may also see a RuntimeWarning from the sigmoid implementation if very large inputs are passed to the exponential; proper weight initialization or using ReLU in hidden layers typically prevents extreme values.
 
 Training on my machine took ~23 minutes for 10 epochs. The loss decreased steadily even though the "accuracy" numbers remain low; that is expected for this task.
 
@@ -123,30 +121,21 @@ for images, row in zip([in_imgs, reconstructed], axes):
 fig.tight_layout(pad=0.1)
 ```
 
-![png]({{site.url}}/assets/cnn/output_11_0.png)
+![Original and reconstructed MNIST digits]({{site.url}}/assets/cnn/output_11_0.png)
 
 The reconstructed images resemble the inputs, but they are not perfect. Training longer, changing the architecture, or using convolutional layers would likely improve visual quality.
 
 ## Notes, improvements and next steps
 
-* Use convolutional auto-encoders (Conv-AEs) for image tasks — they preserve spatial structure and generally produce better reconstructions.
+* Use convolutional auto-encoders (Conv-AEs) for image tasks since they preserve spatial structure and generally produce better reconstructions.
 * Add a bottleneck with fewer neurons to force a more compact latent representation.
 * Try different loss functions (e.g., binary cross-entropy for normalized pixels) or perceptual losses for visually better reconstructions.
 * Implement denoising auto-encoders by adding noise to inputs and training the model to predict the clean images.
 * Save and version model weights and architecture when relying on reconstructed outputs as compressed storage.
 
-## Conclusion
+## Wrapping Up
 
 We implemented and trained a simple auto-encoder from scratch using a custom neural-network package and MNIST. This post demonstrates the basic idea and provides directions for improving the model (convolutions, bottlenecking, denoising, and different losses). I hope you find it useful.
-
-If you'd like, I can:
-* Replace the fully connected model with a convolutional auto-encoder example.
-* Add code to save/load model weights and demonstrate compression ratio calculations.
-* Show a denoising auto-encoder variant with example noisy inputs.
-
-```python
-
-```
 
 
 

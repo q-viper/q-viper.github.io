@@ -10,6 +10,7 @@ tags:
     - plotly
 header:
   teaser: assets/streamlit_blog/multiple.png
+description: "Build an interactive exploratory data analysis dashboard in Python using Streamlit and Plotly."
 ---
 Data Dashboards are getting highly popular because the need to get insights from data is getting increased. One of the few ways we find the insights from the data is via dashboards. And for Data Analysts, there are options like [tableau](https://www.tableau.com/). But not all of them are for free. However, we can make some cool dashboards using Streamlit and in this blog, we will explore how.
  
@@ -45,10 +46,10 @@ streamlit run main.py
 ```
 * We could see something like below on the terminal:
  
-![]({{site.url}}/assets/streamlit_blog/terminal.png)
+![First Streamlit App: terminal]({{site.url}}/assets/streamlit_blog/terminal.png)
  
 * If the link does not open to the browser by itself, open it. And we could see our markdown text on the web page.
-![]({{site.url}}/assets/streamlit_blog/first_app.png)
+![First Streamlit App: first app]({{site.url}}/assets/streamlit_blog/first_app.png)
  
  
 ## First Plotly Plot in Streamlit
@@ -89,7 +90,7 @@ In above code, we did:
 * We plotted a line plot using Pandas iplot attribute. **Cufflinks allowed us to use iplot with Pandas object.**
 * To be able to use that figure in streamlit app, we used `asFigure=True` in `iplot` and then passed figure inside `st.plotly_chart`
  
-![]({{site.url}}/assets/streamlit_blog/first_plot.png)
+![First plot]({{site.url}}/assets/streamlit_blog/first_plot.png)
  
 ## Adding Dropdown for Location
 The above plot was for entire locations and if we look carefully to all the locations, there are values like World, Asia and so on which are aggregated values and if we want to view world's daily trend, we must either filter out rows of locations like World, Asia or we must select rows with those values. But doing filter or selection inside a code will not be much of a good idea so lets make a drop down. Just below the function, we will modify code to look like below:
@@ -122,7 +123,7 @@ What we did is:
  
 We can see something like below:
  
-![]({{site.url}}/assets/streamlit_blog/second_plot.png)
+![Adding Dropdown for Location: second plot]({{site.url}}/assets/streamlit_blog/second_plot.png)
  
 ## Adding A Checkbox to Show Data
 It is even simpler. Add below code just below the markdown to show the location selected.
@@ -143,7 +144,7 @@ st.plotly_chart(fig)
  
 We created a checkbox on the sidebar and if it is clicked, we will push the data in `st.dataframe`. Below is the result in the web app.
  
-![]({{site.url}}/assets/streamlit_blog/data1.png)
+![Adding A Checkbox to Show Data: data1]({{site.url}}/assets/streamlit_blog/data1.png)
  
 But the data is not very readable. So let's create a new drop down, where we will select the type of trend. But let's first create possible metrics or trend of data that we want visualize:
 1. **Daily Cases**: How many cases were there on a daily level?
@@ -213,11 +214,11 @@ What we did in above code is:
  
 The result should look like below:
  
-![]({{site.url}}/assets/streamlit_blog/show_trend1.png)
+![Date Level Trend Data: show trend1]({{site.url}}/assets/streamlit_blog/show_trend1.png)
  
 And if we selected all the columns with weekly trend of Afghanistan,
  
-![]({{site.url}}/assets/streamlit_blog/weekly_trend1.png)
+![Date Level Trend Data: weekly trend1]({{site.url}}/assets/streamlit_blog/weekly_trend1.png)
  
  
 ## Date Level Trend Visualization
@@ -237,7 +238,7 @@ But remove the code of visualization we added earlier.
  
 We can see something like below:
  
-![]({{site.url}}/assets/streamlit_blog/subplots.png)
+![Date Level Trend Visualization: subplots]({{site.url}}/assets/streamlit_blog/subplots.png)
  
 ## Comparison Between N Countries
 In the above plots, we were only plotting plots of a single location but what if we want to compare between two by viewing the same on the same figure? This is not possible by default so we will tweak the code a little bit.
@@ -498,10 +499,10 @@ if analysis_type=="Multiple":
  
 ### Output
 #### Single
-![]({{site.url}}/assets/streamlit_blog/single.png)
+![Single]({{site.url}}/assets/streamlit_blog/single.png)
  
 #### Multiple
-![]({{site.url}}/assets/streamlit_blog/multiple.png)
+![Multiple]({{site.url}}/assets/streamlit_blog/multiple.png)
  
  
 ```python

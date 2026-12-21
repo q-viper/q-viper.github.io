@@ -11,6 +11,7 @@ tags:
   - image compression
 header:
   teaser: assets/huffman/huffman.png
+description: "Implement lossless Huffman coding compression and decoding from scratch in Python."
 ---
 
 ## Huffman Coding

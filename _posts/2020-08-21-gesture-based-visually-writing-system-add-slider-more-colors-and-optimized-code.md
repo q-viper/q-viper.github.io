@@ -13,6 +13,7 @@ tags:
   - opencv
   - python computer vision
   - VUI
+description: "Part 4: Add brush-size sliders, extra colors, and faster frame handling to the OpenCV gesture writing system."
 ---
 **Contents**
 * TOC
@@ -24,9 +25,9 @@ If I have to write about the part, then this is the 4th part or 4th version of <
 
 This is part of [Gesture Based Visually Writing System](https://github.com/q-viper/Contour-Based-Writing/).
 * [Gesture-Based Visually Writing System Using OpenCV and Python](https://dataqoil.com/2020/08/01/gesture-based-visually-writing-system-using-opencv-and-python/)
-* [Gesture-Based Visually Writing System: Adding Visual User Interface](https://dataqoil.com/2020/08/11/gesture-based-visually-writing-system-make-a-visual-user-interface/)
+* [Gesture-Based Visually Writing System: Adding Visual User Interface](https://dataqoil.com/2020/08/10/gesture-based-visually-writing-system-make-a-visual-user-interface/)
 * [Gesture Based Visually Writing System: Adding Virtual Animation, New Mode and New VUI](https://dataqoil.com/2020/08/14/gesture-based-visually-writing-system-adding-virtual-animation-new-mode-and-new-vui/)
-* [Gesture Based Visually Writing System: Add Slider, More Colors and Optimized OOP code](https://dataqoil.com/2020/08/21/gesture-based-visually-writing-system-add-slider-more-colors-and-optimized-code/)
+* [Gesture Based Visually Writing System: Add Slider, More Colors and Optimized OOP code](https://dataqoil.com/2020/08/20/gesture-based-visually-writing-system-add-slider-more-colors-and-optimized-code/)
 * [Gesture-Based Visually Writing System: Building a Web App Using Flask](https://dataqoil.com/2020/08/28/gesture-based-visually-writing-system-building-a-web-app-using-flask/)
 
 ### What now?
@@ -34,7 +35,7 @@ This is part of [Gesture Based Visually Writing System](https://github.com/q-vip
 * I will also add a new mode. And that mode is the most essential one. A slider to change the size of a pointer.
 
 The entire system can be divided onto 3 parts. And if I have to make a diagram then it will be something like below.
-![png](https://q-viper.github.io/assets/contour-writing/oop.png)
+![png](https://q-viper.github.io/assets/contour-writing/OOP.png)
 
 ### VUI
 A class representing Visual User Interface, which will lie above the canvas and contains icons, and an interacting panel. Some common methods are written inside the box and the communication medium between the classes is a VUI object and sometimes attributes. One example of communication is, the class Contour Writing sends the current location of the pointer to VUI and VUI shows the pointer on the VUI region (if lies). Then the view applies animation on icons and tries to set the mode. Then VUI's current window is sent back along with running mode.
@@ -48,7 +49,7 @@ A class that handles all other classes and performs contour extraction tasks usi
 ### Before Anything
 Before anything, I am requesting you to view my previous blogs and only then return to this blog. Because the blogs below are the earlier version of the codes and concepts. I am still using the same concepts and also you will be amazed to see how much I have progressed. I am only going to describe what is happening here on very little. Hence, if you are new to this project then it is the best idea to view them. Please view them serially.
 * [Gesture-Based Visually Writing System Using OpenCV and Python](https://dataqoil.com/2020/08/01/gesture-based-visually-writing-system-using-opencv-and-python/)
-* [Gesture-Based Visually Writing System: Adding Visual User Interface](https://dataqoil.com/2020/08/11/gesture-based-visually-writing-system-make-a-visual-user-interface/)
+* [Gesture-Based Visually Writing System: Adding Visual User Interface](https://dataqoil.com/2020/08/10/gesture-based-visually-writing-system-make-a-visual-user-interface/)
 * [Gesture Based Visually Writing System: Adding Virtual Animation, New Mode and New VUI](https://dataqoil.com/2020/08/14/gesture-based-visually-writing-system-adding-virtual-animation-new-mode-and-new-vui/)
 
 ## Dependencies

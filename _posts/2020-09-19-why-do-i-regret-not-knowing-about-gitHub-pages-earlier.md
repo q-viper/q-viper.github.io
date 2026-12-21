@@ -6,6 +6,7 @@ related_image: assets/scene.jpg
 subtitle: A journal of Viper.
 comments_id: 24
 # permalink: personal/why-do-i-regret-not-knowing-about-gitHub-pages-earlier
+description: "Why GitHub Pages with Jekyll is a fast, free way for developers to host technical blogs and project portfolios."
 ---
 
 **Contents**

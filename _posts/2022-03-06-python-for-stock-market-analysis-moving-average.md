@@ -11,6 +11,7 @@ tags:
     - plotly
 header:
   teaser: assets/stock_analysis/candle.png
+description: "Part 1 of Stock Market Analysis in Python: compute SMA, EMA, WMA, and moving statistics on yfinance data."
 ---
 ## Introduction
 This blog is a first part of our series **Python for Stock Market Analysis**.
@@ -259,7 +260,7 @@ fig.write_image("stock_analysis/dist.png")
 fig.show()
 ```
 
-![]({{site.url}}/assets/stock_analysis/dist.png)
+![Dist]({{site.url}}/assets/stock_analysis/dist.png)
 
 
 
@@ -274,7 +275,7 @@ fig = df.iplot(kind="box",subplots=True, title="Box of All Variables", asFigure=
 fig.write_image("stock_analysis/box.png")
 fig.show()
 ```
-![]({{site.url}}/assets/stock_analysis/box.png)
+![Box]({{site.url}}/assets/stock_analysis/box.png)
 
 
 It seems that we have too many outliers but it does not matter right now.
@@ -388,7 +389,7 @@ fig.write_image("stock_analysis/trend.png")
 fig.show()
 ```
 
-![]({{site.url}}/assets/stock_analysis/trend.png)
+![Summary of our data: trend]({{site.url}}/assets/stock_analysis/trend.png)
 
 
 As we can see in the above plot that, the trend of the OHLC is in increasing order while Volume is not. The values of share increases/decreases but in overall, it seems to be increasing.
@@ -784,17 +785,17 @@ for s,c in zip(smac,col):
     fig.show()
 ```
 
-![]({{site.url}}/assets/stock_analysis/sma_close.png)
+![Plotting SMA of All: sma close]({{site.url}}/assets/stock_analysis/sma_close.png)
 
-![]({{site.url}}/assets/stock_analysis/sma_open.png)
+![Plotting SMA of All: sma open]({{site.url}}/assets/stock_analysis/sma_open.png)
 
-![]({{site.url}}/assets/stock_analysis/sma_high.png)
+![Plotting SMA of All: sma high]({{site.url}}/assets/stock_analysis/sma_high.png)
 
-![]({{site.url}}/assets/stock_analysis/sma_low.png)
+![Plotting SMA of All: sma low]({{site.url}}/assets/stock_analysis/sma_low.png)
 
-![]({{site.url}}/assets/stock_analysis/sma_volume.png)
+![Plotting SMA of All: sma volume]({{site.url}}/assets/stock_analysis/sma_volume.png)
 
-![]({{site.url}}/assets/stock_analysis/sma_adj_close.png)
+![Plotting SMA of All: sma adj close]({{site.url}}/assets/stock_analysis/sma_adj_close.png)
 
 
 We can not see the much difference between WMA and SMA and it is because of the level (daily) of our data. Lets try to plot data of last 100 days only.
@@ -807,17 +808,17 @@ for s,c,w in zip(smac,col, wmac):
     fig.show()
 ```
 
-![]({{site.url}}/assets/stock_analysis/sma_close2.png)
+![Plotting SMA of All: sma close2]({{site.url}}/assets/stock_analysis/sma_close2.png)
 
-![]({{site.url}}/assets/stock_analysis/sma_open2.png)
+![Plotting SMA of All: sma open2]({{site.url}}/assets/stock_analysis/sma_open2.png)
 
-![]({{site.url}}/assets/stock_analysis/sma_high2.png)
+![Plotting SMA of All: sma high2]({{site.url}}/assets/stock_analysis/sma_high2.png)
 
-![]({{site.url}}/assets/stock_analysis/sma_low2.png)
+![Plotting SMA of All: sma low2]({{site.url}}/assets/stock_analysis/sma_low2.png)
 
-![]({{site.url}}/assets/stock_analysis/sma_volume2.png)
+![Plotting SMA of All: sma volume2]({{site.url}}/assets/stock_analysis/sma_volume2.png)
 
-![]({{site.url}}/assets/stock_analysis/sma_adj_close2.png)
+![Plotting SMA of All: sma adj close2]({{site.url}}/assets/stock_analysis/sma_adj_close2.png)
 
 Now it is more clearer. Looking over the plot of open,
 * We can clearly see that the default value of the open have some spikes and huge downfalls.
@@ -1372,17 +1373,17 @@ for s,c,w,e in zip(smac,col, wmac, emac):
     fig.show()
 ```
 
-![]({{site.url}}/assets/stock_analysis/ema_close.png)
+![Plotting EMA of All: ema close]({{site.url}}/assets/stock_analysis/ema_close.png)
 
-![]({{site.url}}/assets/stock_analysis/ema_open.png)
+![Plotting EMA of All: ema open]({{site.url}}/assets/stock_analysis/ema_open.png)
 
-![]({{site.url}}/assets/stock_analysis/ema_high.png)
+![Plotting EMA of All: ema high]({{site.url}}/assets/stock_analysis/ema_high.png)
 
-![]({{site.url}}/assets/stock_analysis/ema_low.png)
+![Plotting EMA of All: ema low]({{site.url}}/assets/stock_analysis/ema_low.png)
 
-![]({{site.url}}/assets/stock_analysis/ema_volume.png)
+![Plotting EMA of All: ema volume]({{site.url}}/assets/stock_analysis/ema_volume.png)
 
-![]({{site.url}}/assets/stock_analysis/ema_adj_close.png)
+![Plotting EMA of All: ema adj close]({{site.url}}/assets/stock_analysis/ema_adj_close.png)
 
 
 Looking over the EMA,it seems that it is much more smoother than the other values. But the smoothness depends on the value of the smoothing. Based on EMA, lots of other important metrics are calculated in Stock Market Analysis and to note down few:
@@ -1452,7 +1453,7 @@ fig.write_image("stock_analysis/candle.png")
 fig.show()
 ```
 
-![]({{site.url}}/assets/stock_analysis/candle.png)
+![Candle]({{site.url}}/assets/stock_analysis/candle.png)
 
 
 ## Moving Median
@@ -1482,17 +1483,17 @@ for s,c,e in zip(smmc,col,emac):
     fig.show()
 ```
 
-![]({{site.url}}/assets/stock_analysis/mma_close.png)
+![Moving Median: mma close]({{site.url}}/assets/stock_analysis/mma_close.png)
 
-![]({{site.url}}/assets/stock_analysis/mma_open.png)
+![Moving Median: mma open]({{site.url}}/assets/stock_analysis/mma_open.png)
 
-![]({{site.url}}/assets/stock_analysis/mma_high.png)
+![Moving Median: mma high]({{site.url}}/assets/stock_analysis/mma_high.png)
 
-![]({{site.url}}/assets/stock_analysis/mma_low.png)
+![Moving Median: mma low]({{site.url}}/assets/stock_analysis/mma_low.png)
 
-![]({{site.url}}/assets/stock_analysis/mma_volume.png)
+![Moving Median: mma volume]({{site.url}}/assets/stock_analysis/mma_volume.png)
 
-![]({{site.url}}/assets/stock_analysis/mma_adj_close.png)
+![Moving Median: mma adj close]({{site.url}}/assets/stock_analysis/mma_adj_close.png)
 
 
 
@@ -1523,17 +1524,17 @@ for s,c,e in zip(smmc,col,emac):
     fig.show()
 ```
 
-![]({{site.url}}/assets/stock_analysis/mva_close.png)
+![Moving Variance: mva close]({{site.url}}/assets/stock_analysis/mma_close.png)
 
-![]({{site.url}}/assets/stock_analysis/mva_open.png)
+![Moving Variance: mva open]({{site.url}}/assets/stock_analysis/mma_open.png)
 
-![]({{site.url}}/assets/stock_analysis/mva_high.png)
+![Moving Variance: mva high]({{site.url}}/assets/stock_analysis/mma_high.png)
 
-![]({{site.url}}/assets/stock_analysis/mva_low.png)
+![Moving Variance: mva low]({{site.url}}/assets/stock_analysis/mma_low.png)
 
-![]({{site.url}}/assets/stock_analysis/mva_volume.png)
+![Moving Variance: mva volume]({{site.url}}/assets/stock_analysis/mma_volume.png)
 
-![]({{site.url}}/assets/stock_analysis/mva_adj_close.png)
+![Moving Variance: mva adj close]({{site.url}}/assets/stock_analysis/mma_adj_close.png)
 
 
 Variance seems to be increasing when there is sudden change in the trend and it seems to be decreasing when the change seems to be normal.

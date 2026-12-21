@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Send Emails with Python smtplib: Plain Text, HTML, Attachments, Gmail SMTP, and Environment Variables"
+title: "Send Plain, HTML, and Attachment Emails in Python"
 date: 2022-07-03 09:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -16,8 +16,8 @@ tags:
   - "EmailMessage"
   - "Attachments"
   - "Environment variables"
-description: "A beginner-friendly guide to sending emails with Python smtplib, including Gmail SMTP, secure environment variables, plain text emails, HTML emails, multiple recipients, and attachments."
-excerpt: "Learn how to send emails with Python using smtplib and EmailMessage. This tutorial covers plain text email, HTML email, attachments, Gmail SMTP, environment variables, and a reusable mailer class."
+description: "Send plain text, HTML, and attachment emails in Python using smtplib, EmailMessage, Gmail SMTP, and env variables."
+excerpt: "Send plain text, HTML, and attachment emails in Python using smtplib, EmailMessage, Gmail SMTP, and env variables."
 header:
   teaser: assets/smtplib/smtp.png
   og_image: assets/smtplib/smtp.png
@@ -573,11 +573,11 @@ mailer.send_folder(
 
 Simple email:
 
-![]({{site.url}}/assets/smtplib/simple.png)
+![Example Screenshots: simple]({{site.url}}/assets/smtplib/simple.png)
 
 Email with attachment:
 
-![]({{site.url}}/assets/smtplib/attached.png)
+![Example Screenshots: attached]({{site.url}}/assets/smtplib/attached.png)
 
 ## Gmail SMTP Setup
 

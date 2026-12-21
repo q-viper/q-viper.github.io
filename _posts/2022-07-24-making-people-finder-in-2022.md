@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Build an Ethical Public Developer Profile Finder in Python with GitHub API, BeautifulSoup, and pandas"
+title: "Build a Public Developer Finder in Python with GitHub API"
 date: 2022-07-24 09:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -16,8 +16,8 @@ tags:
   - "pandas"
   - "Ethical Scraping"
   - "Public Data"
-description: "A safer beginner-friendly tutorial on building a public developer profile finder in Python using the GitHub API, BeautifulSoup basics, pandas, and ethical scraping practices."
-excerpt: "Learn how to build a public developer profile finder in Python using GitHub Search API, requests, pandas, and ethical data collection practices."
+description: "Build a public developer profile finder in Python using the GitHub Search API, requests, pandas, and ethical practices."
+excerpt: "Build a public developer profile finder in Python using the GitHub Search API, requests, pandas, and ethical practices."
 header:
   teaser: assets/people_finder/github_search.png
   og_image: assets/people_finder/github_search.png
@@ -109,7 +109,7 @@ The original blog started with Google search and LinkedIn profile links.
 
 For example:
 
-![]({{site.url}}/assets/people_finder/google.png)
+![Google]({{site.url}}/assets/people_finder/google.png)
 
 This approach has problems:
 
@@ -142,7 +142,7 @@ GitHub also provides an official API, which is better than scraping HTML pages.
 
 The GitHub Search page looks like this:
 
-![]({{site.url}}/assets/people_finder/github_search.png)
+![Why Use GitHub API?: github search]({{site.url}}/assets/people_finder/github_search.png)
 
 Instead of scraping this HTML page, we will use the API.
 
@@ -489,7 +489,7 @@ for column in numeric_columns:
 
 In the original version, we plotted GitHub followers using Seaborn.
 
-![]({{site.url}}/assets/people_finder/output_44_1.png)
+![Plot Followers figure]({{site.url}}/assets/people_finder/output_44_1.png)
 
 We can do it like this:
 

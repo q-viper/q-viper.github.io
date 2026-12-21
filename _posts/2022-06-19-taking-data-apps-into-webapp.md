@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Build an Interactive Data Science Web App with Streamlit, Plotly, pandas, and scikit-learn"
+title: "Build a Data Science Web App with Streamlit and Plotly"
 date: 2022-06-19 09:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -18,8 +18,8 @@ tags:
   - "Data App"
   - "Classification"
   - "Clustering"
-description: "A beginner-friendly tutorial on building an interactive data science web app with Streamlit, Plotly, pandas, and scikit-learn for EDA, clustering, regression, classification, model saving, and inference."
-excerpt: "Learn how to turn a notebook-based data science project into an interactive Streamlit web app with Plotly charts, EDA tools, clustering, regression, classification, saved models, and inference forms."
+description: "Turn a Python data science workflow into an interactive Streamlit web app with Plotly charts and scikit-learn models."
+excerpt: "Turn a Python data science workflow into an interactive Streamlit web app with Plotly charts and scikit-learn models."
 header:
   teaser: assets/data_app/10.png
   og_image: assets/data_app/10.png
@@ -75,7 +75,7 @@ We will build a Streamlit app with these modes:
 
 The final app will look similar to the original screenshots.
 
-![]({{site.url}}/assets/data_app/10.png)
+![What We Are Building figure]({{site.url}}/assets/data_app/10.png)
 
 ## Dataset
 
@@ -286,15 +286,15 @@ The original analysis compared each column using box plots and histograms.
 
 Examples:
 
-![]({{site.url}}/assets/data_app/summary_Humidity.png)
+![Exploratory Data Analysis: summary Humidity]({{site.url}}/assets/data_app/summary_Humidity.png)
 
-![]({{site.url}}/assets/data_app/summary_HumidityRatio.png)
+![Exploratory Data Analysis: summary HumidityRatio]({{site.url}}/assets/data_app/summary_HumidityRatio.png)
 
-![]({{site.url}}/assets/data_app/summary_Light.png)
+![Exploratory Data Analysis: summary Light]({{site.url}}/assets/data_app/summary_Light.png)
 
-![]({{site.url}}/assets/data_app/summary_Occupancy.png)
+![Exploratory Data Analysis: summary Occupancy]({{site.url}}/assets/data_app/summary_Occupancy.png)
 
-![]({{site.url}}/assets/data_app/summary_Temperature.png)
+![Exploratory Data Analysis: summary Temperature]({{site.url}}/assets/data_app/summary_Temperature.png)
 
 From these plots, we can see that the feature distributions are not identical across train and test data. This is important because models may perform differently when the test data distribution changes.
 
@@ -366,7 +366,7 @@ st.dataframe(dfs["train"])
 
 The app should look like this:
 
-![]({{site.url}}/assets/data_app/1.png)
+![First Streamlit App figure]({{site.url}}/assets/data_app/1.png)
 
 Run the app:
 
@@ -483,7 +483,7 @@ def make_feature_comparison_plot(dfs, column):
 
 The EDA app should look like this:
 
-![]({{site.url}}/assets/data_app/2.png)
+![EDA Mode figure]({{site.url}}/assets/data_app/2.png)
 
 ## Clustering Mode
 
@@ -498,49 +498,49 @@ The original notebook used:
 
 Example K-Means outputs:
 
-![]({{site.url}}/assets/data_app/kmeans_2.png)
+![Clustering Mode: kmeans 2]({{site.url}}/assets/data_app/kmeans_2.png)
 
-![]({{site.url}}/assets/data_app/kmeans_3.png)
+![Clustering Mode: kmeans 3]({{site.url}}/assets/data_app/kmeans_3.png)
 
-![]({{site.url}}/assets/data_app/kmeans_4.png)
+![Clustering Mode: kmeans 4]({{site.url}}/assets/data_app/kmeans_4.png)
 
-![]({{site.url}}/assets/data_app/kmeans_5.png)
+![Clustering Mode: kmeans 5]({{site.url}}/assets/data_app/kmeans_5.png)
 
-![]({{site.url}}/assets/data_app/kmeans_cvi5.png)
+![Clustering Mode: kmeans cvi5]({{site.url}}/assets/data_app/kmeans_cvi5.png)
 
 ## PCA for Dimensionality Reduction
 
 The original notebook also used PCA to reduce the data to lower-dimensional components.
 
-![]({{site.url}}/assets/data_app/output_33_0.png)
+![PCA for Dimensionality Reduction figure]({{site.url}}/assets/data_app/output_33_0.png)
 
-![]({{site.url}}/assets/data_app/output_33_2.png)
+![PCA for Dimensionality Reduction figure]({{site.url}}/assets/data_app/output_33_2.png)
 
 After PCA, the clusters are easier to visualize.
 
-![]({{site.url}}/assets/data_app/pca_kmeans_2.png)
+![PCA for Dimensionality Reduction: pca kmeans 2]({{site.url}}/assets/data_app/pca_kmeans_21.png)
 
-![]({{site.url}}/assets/data_app/pca_kmeans_3.png)
+![PCA for Dimensionality Reduction: pca kmeans 3]({{site.url}}/assets/data_app/pca_kmeans_31.png)
 
-![]({{site.url}}/assets/data_app/pca_kmeans_4.png)
+![PCA for Dimensionality Reduction: pca kmeans 4]({{site.url}}/assets/data_app/pca_kmeans_41.png)
 
-![]({{site.url}}/assets/data_app/pca_kmeans_5.png)
+![PCA for Dimensionality Reduction: pca kmeans 5]({{site.url}}/assets/data_app/pca_kmeans_51.png)
 
-![]({{site.url}}/assets/data_app/pca_kmeans_cvi.png)
+![PCA for Dimensionality Reduction: pca kmeans cvi]({{site.url}}/assets/data_app/pca_kmeans_cvi.png)
 
 ## K-Medoids
 
 The original version also tried K-Medoids.
 
-![]({{site.url}}/assets/data_app/kmedoids_2.png)
+![K-Medoids: kmedoids 2]({{site.url}}/assets/data_app/kmedoids_2.png)
 
-![]({{site.url}}/assets/data_app/kmedoids_3.png)
+![K-Medoids: kmedoids 3]({{site.url}}/assets/data_app/kmedoids_3.png)
 
-![]({{site.url}}/assets/data_app/kmedoids_4.png)
+![K-Medoids: kmedoids 4]({{site.url}}/assets/data_app/kmedoids_4.png)
 
-![]({{site.url}}/assets/data_app/kmedoids_5.png)
+![K-Medoids: kmedoids 5]({{site.url}}/assets/data_app/kmedoids_5.png)
 
-![]({{site.url}}/assets/data_app/kmedoids_kvi.png)
+![K-Medoids: kmedoids kvi]({{site.url}}/assets/data_app/kmedoids_kvi.png)
 
 ## Clustering Function
 
@@ -656,9 +656,9 @@ def render_clustering_mode(dfs):
 
 The clustering app should look like this:
 
-![]({{site.url}}/assets/data_app/3.png)
+![Clustering Function figure]({{site.url}}/assets/data_app/3.png)
 
-![]({{site.url}}/assets/data_app/4.png)
+![Clustering Function figure]({{site.url}}/assets/data_app/4.png)
 
 ## Regression Mode
 
@@ -675,11 +675,11 @@ The original models were:
 
 Example output:
 
-![]({{site.url}}/assets/data_app/5.png)
+![Regression Mode figure]({{site.url}}/assets/data_app/5.png)
 
 Then coefficients and prediction input were added:
 
-![]({{site.url}}/assets/data_app/6.png)
+![Regression Mode figure]({{site.url}}/assets/data_app/6.png)
 
 ## Regression Model Function
 
@@ -777,9 +777,9 @@ It also displayed:
 
 Example app screenshots:
 
-![]({{site.url}}/assets/data_app/7.png)
+![Classification Mode figure]({{site.url}}/assets/data_app/7.png)
 
-![]({{site.url}}/assets/data_app/8.png)
+![Classification Mode figure]({{site.url}}/assets/data_app/8.png)
 
 ## Classification Model Function
 
@@ -998,9 +998,9 @@ Inference mode loads a saved model and lets users make predictions.
 
 The original final app showed inference input and prediction output.
 
-![]({{site.url}}/assets/data_app/9.png)
+![Inference Mode figure]({{site.url}}/assets/data_app/9.png)
 
-![]({{site.url}}/assets/data_app/10.png)
+![Inference Mode figure]({{site.url}}/assets/data_app/10.png)
 
 Here is a cleaner implementation.
 

@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Python Generators: Beginner Guide to yield, Iterators, Generator Expressions, and Memory-Efficient Code"
+title: "Python Generators: yield, Iterators, and Lazy Evaluation"
 date: 2022-09-11 01:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -14,8 +14,8 @@ tags:
   - "Generator expressions"
   - "Memory efficient Python"
   - "Python functions"
-description: "A beginner-friendly guide to Python generators, covering yield, iterators, next(), StopIteration, generator expressions, memory efficiency, file reading, yield from, and common mistakes."
-excerpt: "Learn how Python generators work using the yield keyword, how they differ from normal functions and lists, and why they are useful for memory-efficient programming."
+description: "Learn how Python generators and yield work, why they save memory over lists, and common generator mistakes to avoid."
+excerpt: "Learn how Python generators and yield work, why they save memory over lists, and common generator mistakes to avoid."
 header:
   teaser: assets/python/pygen.png
   og_image: assets/python/pygen.png

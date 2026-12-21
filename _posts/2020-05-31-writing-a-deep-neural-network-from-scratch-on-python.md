@@ -12,6 +12,7 @@ tags:
   - machine learning from scratch
   - neural networks
   - python
+description: "Implement a multilayer feed-forward deep neural network from scratch in Python using NumPy, activations, and backprop."
 ---
  
 **Contents**
@@ -744,7 +745,7 @@ m.summary()
 m.train(x[:], y[:], epochs=100, batch_size=32)
 ```
  
-# 4. Let's do something interesting.
+## 4. Let's do something interesting.
 ## 4.1 Preparing Train/Validate data
 Up to now, we have done some training only. But it is <b>not a good idea to boast the train accuracy.</b> We need to take validation data also. For that lets modify our few methods. First, we will edit `__init__` method of our `NN`.\
 ```python

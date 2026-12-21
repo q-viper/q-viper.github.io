@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Making Money with Programming: Beginner Roadmap for Freelancing, Remote Work, and Portfolio Building"
+title: "Making Money with Programming: Practical Developer Guide"
 date: 2022-11-08 09:29:17 +0100
 last_modified_at: 2026-06-16
 categories:
@@ -16,8 +16,8 @@ tags:
   - "Portfolio"
   - "GitHub"
   - "Developer career"
-description: "A beginner-friendly roadmap for making money with programming through skills, projects, GitHub, portfolio building, freelancing platforms, and remote work."
-excerpt: "Learn practical ways to make money with programming, from building skills and personal projects to creating a portfolio, finding freelancing work, and using platforms like Upwork."
+description: "Practical ways to earn with programming: building skills, shipping portfolio projects, freelancing, and remote work."
+excerpt: "Practical ways to earn with programming: building skills, shipping portfolio projects, freelancing, and remote work."
 header:
   teaser: assets/freelancing/getting_started/image6.jpg
   og_image: assets/freelancing/getting_started/image6.jpg
@@ -36,7 +36,7 @@ Making money with programming has become more realistic than ever. Software is n
 
 Because of this, programming is not only a job skill. It can also become a way to freelance, build products, work remotely, create a portfolio, and earn side income.
 
-![]({{site.url}}/assets/freelancing/getting_started/image6.jpg)
+![Making Money with Programming: Practical Developer Guide figure]({{site.url}}/assets/freelancing/getting_started/image6.jpg)
 
 Image from Pixabay Free Images.
 
@@ -78,7 +78,7 @@ Before making money with programming, you need something useful to sell. The fir
 
 If you spend many hours on social media platforms like Facebook, TikTok, or Instagram only for entertainment, you are mostly giving away your time and attention. But if you spend some of that time learning programming, building projects, and publishing your work, you slowly create something valuable.
 
-![]({{site.url}}/assets/freelancing/getting_started/image3.jpg)
+![Have a Skillset figure]({{site.url}}/assets/freelancing/getting_started/image3.jpg)
 
 Image from Pixabay Free Images.
 
@@ -99,7 +99,7 @@ Good beginner-friendly skills include:
 
 After learning the basics, the most important step is to build personal projects.
 
-![]({{site.url}}/assets/freelancing/getting_started/image7.jpg)
+![Have a Skillset figure]({{site.url}}/assets/freelancing/getting_started/image7.jpg)
 
 Image from Pixabay Free Images.
 
@@ -318,7 +318,7 @@ You learned programming. You built projects. You created a GitHub profile. Now y
 
 A portfolio helps people understand what you can do.
 
-![]({{site.url}}/assets/freelancing/getting_started/image2.jpg)
+![Have a Compelling Portfolio figure]({{site.url}}/assets/freelancing/getting_started/image2.jpg)
 
 Image from Pixabay Free Images.
 
@@ -344,7 +344,7 @@ You can learn about it from the official GitHub guide: [Managing your profile RE
 
 Below is my GitHub README as of December 2022.
 
-![]({{site.url}}/assets/freelancing/getting_started/image8.png)
+![GitHub Profile README figure]({{site.url}}/assets/freelancing/getting_started/image8.png)
 
 Image from an Author.
 
@@ -398,7 +398,7 @@ Common options include:
 
 I first chose the LinkedIn job portal. I did not get many opportunities that matched my profile and interests. Many recruiters also ghosted me. At that time, I thought the main reason was that I was not good enough.
 
-![]({{site.url}}/assets/freelancing/getting_started/image4.jpg)
+![Choose the Battlefield figure]({{site.url}}/assets/freelancing/getting_started/image4.jpg)
 
 Image from Pixabay Free Images.
 
@@ -428,7 +428,7 @@ There were also many things to consider:
 
 For me, it felt difficult and a little boring at the beginning.
 
-![]({{site.url}}/assets/freelancing/getting_started/image5.png)
+![Trying Freelancer.com figure]({{site.url}}/assets/freelancing/getting_started/image5.png)
 
 Image from [profit.pakistantoday.com](https://profit.pakistantoday.com.pk/2017/07/26/freelancer-com-unveils-50-fastest-growing-online-jobs/).
 
@@ -436,7 +436,7 @@ Image from [profit.pakistantoday.com](https://profit.pakistantoday.com.pk/2017/0
 
 For my third attempt, I chose [Upwork](https://www.upwork.com/). One of my successful freelancer friends suggested it to me, and I found it better for my style.
 
-![]({{site.url}}/assets/freelancing/getting_started/image1.png)
+![Trying Upwork figure]({{site.url}}/assets/freelancing/getting_started/image1.png)
 
 Image from [biz30.timedoctor.com/](https://biz30.timedoctor.com/).
 

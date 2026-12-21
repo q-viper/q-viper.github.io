@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Tweet Scraping with Tweepy: Search X/Twitter Posts Using API v2, pandas, and CSV Export"
+title: "Scraping Tweets with Tweepy and X API v2 in Python"
 date: 2022-06-04 09:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -17,8 +17,8 @@ tags:
   - "Social Media Data"
   - "API v2"
   - "CSV Export"
-description: "A beginner-friendly guide to collecting public X/Twitter posts with Tweepy and the X API v2, using bearer tokens, environment variables, recent search, pagination, pandas, and CSV export."
-excerpt: "Learn how to collect public X/Twitter posts with Tweepy using the modern X API v2 Client, recent search, pagination, safe API-key handling, pandas DataFrames, and CSV export."
+description: "Collect public X/Twitter posts with Tweepy and API v2, paginate results, store them in pandas, and export to CSV."
+excerpt: "Collect public X/Twitter posts with Tweepy and API v2, paginate results, store them in pandas, and export to CSV."
 header:
   teaser: assets/twitter_bot/twitter_app.png
   og_image: assets/twitter_bot/twitter_app.png
@@ -101,11 +101,11 @@ For recent search with API v2, the simplest setup usually uses the **Bearer Toke
 
 Developer app setup screenshot:
 
-![](https://q-viper.github.io/assets/twitter_bot/bot_name.png)
+![Getting API Keys: bot name](https://q-viper.github.io/assets/twitter_bot/bot_name.png)
 
 API key screenshot:
 
-![](https://q-viper.github.io/assets/twitter_bot/apikey.png)
+![Getting API Keys: apikey](https://q-viper.github.io/assets/twitter_bot/apikey.png)
 
 Do not share these keys publicly.
 

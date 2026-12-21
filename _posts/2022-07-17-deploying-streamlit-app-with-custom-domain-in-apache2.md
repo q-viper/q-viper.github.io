@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Deploy a Streamlit App on a Custom Domain with Apache2, Ubuntu, systemd, and HTTPS"
+title: "Deploy Streamlit on a Custom Domain with Apache2 & HTTPS"
 date: 2022-07-17 09:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -17,8 +17,8 @@ tags:
   - "Certbot"
   - "HTTPS"
   - "VPS"
-description: "A beginner-friendly guide to deploying a Streamlit app on a custom domain using Ubuntu, Apache2 reverse proxy, systemd service, DNS records, UFW firewall, and HTTPS with Certbot."
-excerpt: "Learn how to host a Streamlit app on your own domain using Apache2 as a reverse proxy, Ubuntu VPS, systemd, DNS records, firewall rules, and HTTPS."
+description: "Host a Streamlit app on Ubuntu with an Apache2 reverse proxy, systemd service, custom DNS, and Certbot HTTPS."
+excerpt: "Host a Streamlit app on Ubuntu with an Apache2 reverse proxy, systemd service, custom DNS, and Certbot HTTPS."
 header:
   teaser: assets/streamlit_live/apached.png
   og_image: assets/streamlit_live/apached.png
@@ -120,13 +120,13 @@ You can buy a domain from providers such as:
 
 After buying a domain, you need to point it to your server.
 
-![]({{site.url}}/assets/streamlit_live/godaddy_ns.png)
+![Step 1: Have a Domain Name: godaddy ns]({{site.url}}/assets/streamlit_live/godaddy_ns.png)
 
 ## Step 2: Understand DNS Records
 
 DNS records tell the internet where your domain should point.
 
-![]({{site.url}}/assets/streamlit_live/dns.png)
+![Dns]({{site.url}}/assets/streamlit_live/dns.png)
 
 The most important record for this tutorial is the **A record**.
 
@@ -239,7 +239,7 @@ http://your_server_ip
 
 You should see the Apache2 default page.
 
-![]({{site.url}}/assets/streamlit_live/apached.png)
+![Step 6: Install Apache2: apached]({{site.url}}/assets/streamlit_live/apached.png)
 
 ## Step 7: Configure Firewall with UFW
 

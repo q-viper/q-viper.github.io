@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "WordCloud in Python: Text Analysis and Twitter Data Visualization"
+title: "WordCloud in Python: Visualizing Tweet Text & Bios"
 date: 2022-12-06 09:29:17 +0100
 last_modified_at: 2026-06-16
 categories:
@@ -15,8 +15,8 @@ tags:
   - "Data visualization"
   - "NLP"
   - "Sentiment analysis"
-description: "Learn how to create WordCloud visualizations in Python using tweet text and user bios, including text cleaning, noise removal, and custom WordCloud plots."
-excerpt: "A beginner-friendly guide to creating WordCloud visualizations in Python from Twitter data, with text cleaning, tweet analysis, and user bio analysis."
+description: "Create WordCloud plots in Python from tweet text and user bios, with text cleaning and noise removal."
+excerpt: "Create WordCloud plots in Python from tweet text and user bios, with text cleaning and noise removal."
 header:
   teaser: /assets/twitter_bot/output_21_0.png
   og_image: /assets/twitter_bot/output_21_0.png

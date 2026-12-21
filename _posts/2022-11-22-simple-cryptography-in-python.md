@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Simple Cryptography Algorithms in Python: Reverse Cipher, Caesar Cipher, and ROT13"
+title: "Simple Cryptography in Python: Reverse, Caesar, and ROT13"
 date: 2022-11-22 09:29:17 +0100
 last_modified_at: 2026-06-16
 categories:
@@ -16,8 +16,8 @@ tags:
   - "ROT13"
   - "Reverse cipher"
   - "Beginner Python"
-description: "Learn simple cryptography algorithms in Python, including reverse cipher, Caesar cipher, and ROT13, with beginner-friendly explanations and code examples."
-excerpt: "A beginner-friendly Python tutorial on simple cryptography algorithms such as reverse cipher, Caesar cipher, and ROT13, including encryption, decryption, and limitations."
+description: "Implement Reverse Cipher, Caesar Cipher, and ROT13 in Python and learn how classic substitution ciphers work."
+excerpt: "Implement Reverse Cipher, Caesar Cipher, and ROT13 in Python and learn how classic substitution ciphers work."
 header:
   teaser: /assets/python/rot13.png
   og_image: /assets/python/rot13.png
@@ -47,8 +47,8 @@ We will cover:
 
 If you are interested in compression or encoding methods for images, you may also like:
 
-- [Run Length Encoding in Python]()
-- [Huffman Encoding in Python]()
+- [Run Length Encoding in Python](/2021/05/24/coding-run-length-encoding-in-python/)
+- [Huffman Encoding in Python](/2021/12/24/coding-huffman-encoding-in-python/)
 
 ## Important Note
 

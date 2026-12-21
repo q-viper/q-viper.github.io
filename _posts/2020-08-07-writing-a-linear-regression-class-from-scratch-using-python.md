@@ -11,6 +11,7 @@ tags:
   - machine learning
   - python
   - scratch
+description: "Write a Linear Regression class from scratch in Python covering cost functions, gradient descent, and feature scaling."
 ---
 
 **Contents**
@@ -18,7 +19,7 @@ tags:
 {:toc}
 
 
-# Linear Regression
+## Linear Regression
 Before there was any ML algorithms, there was a concept and that was regression.
 
 Linear Regression is considered as the process of finding the value or guessing a dependent variable using the number of independent variables. Take for a example:- predicting a price of house using variables like, size of house, age etc.
@@ -26,7 +27,7 @@ Linear Regression is considered as the process of finding the value or guessing 
 There are frameworks like `scikit-learn` which can perform a linear regression on a moment but lets get it from the scratch.
 
 
-# Credits
+## Credits
 Credits goes to the author of below repository from where, I have learned the most important concepts of ML and I am using some modified version of codes present there and then I will be using my own version of codes to play with LR from Scratch. 
 <b>This notebook is inspired by the github repo of Tarry Singh and I have referenced most of the codes from that repo. Please leave a star on it.</b>
 * [Artificial Intelligence Deep Learning Machine Learning Tutorials](https://www.github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials)(Most awesome repository.)
@@ -41,7 +42,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 ```
 
-# Linear Regression with only one variable
+## Linear Regression with only one variable
 Which will be just like the case:- `y=mx+c`.
 
 
@@ -320,7 +321,7 @@ plt.show()
 ![png]({{site.url}}/assets/linear-regression/output_13_0.png)
 
 
-# LR with multiple variables
+## LR with multiple variables
 While using multiple parameters, we might strike different problems of convergence. One way of avoiding is by doing Normalization. The way of normalizing feature is known as `Feature Normalization`.
 The dataset we will be using here consists of 3 columns. 
 * Size of the house (in square feet)
@@ -498,7 +499,7 @@ print("Answer: $%0.2f" % float(hypothesis_fxn(thetas, [1, 1650, 3])))
     Answer: $293081.46
     
 
-# Lets write a class for Linear Regression from scratch.
+## Lets write a class for Linear Regression from scratch.
 I have used some of codes above to write a class of LR.
 
 
@@ -772,7 +773,7 @@ plt.legend()
 ![png]({{site.url}}/assets/linear-regression/output_34_1.png)
 
 
-# Bonus Topic
+## Bonus Topic
 Check our model with `sklearn`'s `LinearRegression`to work with `boston_housing` dataset. 
 
 This dataset is an example of linear regression dataset where our attempt will be to train a model to find a best fit of parameters for the regression problems. There are 13 columns and each represents distinct features. We will compare our model's and Sklearn's model.
@@ -890,11 +891,11 @@ diff
 
 
 
-# Finally
+## Finally
 On above block, we can clearly see that mse is very low between sklearn's output and our model's output. Which means than we did really great. 
 
 ## When to use from scratch or framework?
 * When we have enough time to cover mathematics and of course on teaching.
 * When we have to work on production level, we should use framework.
 
-# Next, we will use Logistic Regression.
+## Next, we will use Logistic Regression.

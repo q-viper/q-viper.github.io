@@ -14,6 +14,7 @@ tags:
   - computer vision
   - Convolutional neural network
   - python
+description: "Build a Convolutional Neural Network (CNN) from scratch in Python to understand convolution, pooling, and backpropagation."
 ---
 **Contents**
 * TOC
@@ -31,7 +32,7 @@ I am sorry for not using a single image here on this blog because I was low on d
     * A gentle introduction to backpropagation and gradient descent from scratch.
 * [Writing top Machine Learning Optimizers from scratch on Python](https://dataqoil.com/2020/06/05/writing-popular-machine-learning-optimizers-from-scratch-on-python/)
     * Gives introduction and python code to optimizers like `GradientDescent` and ADAM`.
-* [Writing a Image Processing Codes from Scratch on Python](https://dataqoil.com/2020/05/30/image-processing-class-from-scratch-on-python/)
+* [Writing a Image Processing Codes from Scratch on Python](https://dataqoil.com/2020/05/29/image-processing-class-from-scratch-on-python/)
     * This post gives a brief introduction to convolution operation and RGB to grayscale conversion from scratch.
     * We will be using the same convolution concept here on this blog.
 
@@ -77,7 +78,7 @@ Testing a model will require huge time, my system is Dell I5 with 8GB RAM and 25
 ## 3.1 Prepare Layers
 Let's prepare layers from scratch for Convolutional Neural Networks from Scratch.
 ### 3.1.1 Feedforward Layer
-For a typical Convolutional Neural Networks from Scratch, we need a feedforward layer as well. I am not going to explain much more here because a previous post about [Writing a Feedforward Neural Network from Scratch on Python](https://dataqoil.com/2020/05/30/writing-a-deep-neural-network-from-scratch-on-python/) has explained already.
+For a typical Convolutional Neural Networks from Scratch, we need a feedforward layer as well. I am not going to explain much more here because a previous post about [Writing a Feedforward Neural Network from Scratch on Python](https://dataqoil.com/2020/05/29/writing-a-deep-neural-network-from-scratch-on-python/) has explained already.
 
 ```python
    class FFL():
@@ -1679,8 +1680,8 @@ This ends the Convolutional Neural Networks from scratch part of the blog. There
 <div class="text_cell_render border-box-sizing rendered_html">
 <h2 id="7-You-might-like-to-view:-">7 You might like to view:-<a class="anchor-link" href="#7-You-might-like-to-view:-">&#182;</a></h2><ul>
 <li><a href="https://dataqoil.com/2020/06/05/writing-popular-machine-learning-optimizers-from-scratch-on-python/">Writing Popular Machine Learning Optimizers from Scratch on Python</a></li>
-<li><a href="https://dataqoil.com/2020/05/30/image-processing-class-from-scratch-on-python/">Writing Image Processing Class From Scratch on Python</a></li>
-<li><a href="https://dataqoil.com/2020/05/30/writing-a-deep-neural-network-from-scratch-on-python/">Writing a Deep Neural Network from Scratch on Python</a></li>
+<li><a href="https://dataqoil.com/2020/05/29/image-processing-class-from-scratch-on-python/">Writing Image Processing Class From Scratch on Python</a></li>
+<li><a href="https://dataqoil.com/2020/05/29/writing-a-deep-neural-network-from-scratch-on-python/">Writing a Deep Neural Network from Scratch on Python</a></li>
 <li><a href="https://dataqoil.com/2020/06/05/convolutional-neural-networks-from-scratch-on-python/">Convolutional Neural Networks from Scratch on Python</a></li>
 </ul>
 

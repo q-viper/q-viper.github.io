@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Build an Image Merger Web Tool in Python with Streamlit, Pillow, OpenCV, and NumPy"
+title: "Build an Image Merger Web Tool in Python with Streamlit"
 date: 2022-08-21 01:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -16,8 +16,8 @@ tags:
   - "NumPy"
   - "Image Processing"
   - "Web App"
-description: "A beginner-friendly tutorial on building an image merger web tool in Python using Streamlit, Pillow, OpenCV, and NumPy, with horizontal and vertical merging, margins, preview, and download support."
-excerpt: "Learn how to build an image merger web app in Python with Streamlit. Upload multiple images, merge them horizontally or vertically, add margins, preview the result, and download the merged image."
+description: "Build a Streamlit image merger in Python to combine images horizontally or vertically with custom margins and downloads."
+excerpt: "Build a Streamlit image merger in Python to combine images horizontally or vertically with custom margins and downloads."
 header:
   teaser: assets/image_tool/hmargin.png
   og_image: assets/image_tool/hmargin.png
@@ -48,7 +48,7 @@ In this tutorial, we will build a simple **image merger web app** using:
 
 The final app can merge multiple images horizontally or vertically, add a margin between them, preview the result, and download the merged image.
 
-![]({{site.url}}/assets/image_tool/merger.png)
+![Merger]({{site.url}}/assets/image_tool/merger.png)
 
 ## Previous Part
 
@@ -132,7 +132,7 @@ st.set_page_config(
 
 The icon used in the app is shown below.
 
-![]({{site.url}}/assets/image_tool/icon.png)
+![Icon]({{site.url}}/assets/image_tool/icon.png)
 
 Adding page configuration makes the Streamlit app feel more polished.
 
@@ -500,7 +500,7 @@ This is the core idea behind the image merger.
 
 The horizontal merger looks like this:
 
-![]({{site.url}}/assets/image_tool/hmerger.png)
+![Horizontal image merge]({{site.url}}/assets/image_tool/hmerger.png)
 
 This is useful when we want images side by side.
 
@@ -508,7 +508,7 @@ This is useful when we want images side by side.
 
 The margin also plays an important role in making the merged image readable.
 
-![]({{site.url}}/assets/image_tool/hmargin.png)
+![Margin Between Images: horizontal margin]({{site.url}}/assets/image_tool/hmargin.png)
 
 Without margin, images may touch each other and look unclear. A small white margin makes the final output cleaner.
 

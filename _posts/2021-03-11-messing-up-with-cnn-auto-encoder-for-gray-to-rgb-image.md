@@ -14,6 +14,7 @@ tags:
   - web development
 header:
   teaser: assets/messing-with-cnn/l_ab/output_32_31.png
+description: "Experiment with convolutional autoencoders in LAB vs RGB color spaces to colorize grayscale images."
 ---
  
 I might stop writing new blogs on this site so please visit [dataqoil.com](https://dataqoil.com) for more cool kinds of stuff.
@@ -21,7 +22,6 @@ I might stop writing new blogs on this site so please visit [dataqoil.com](https
 Image colorization has recently been popular with the rise of powerful hardwares like GPU. CNN has been so famous in the last few years and these days many state of the art techniques are here to do amazing things on computer vision. One can not stop by listing the names of those researches. In the first few notebooks, I am thinking about Grayscale to RGB conversion. My work might not be complete but I intend to update it and add more concepts too. **I am only messing up with CNN**.
  
  
-# Conversion of Grayscale Image to RGB
 Here in this blog, I am not doing anything amazing other than making a CNN and feeding it with Grayscale image as input and comparing it with its corresponding RGB image, and checking how well it will perform as the time passes.
  
 As we all know, RGB to Grayscale is an irreversible process and once it is done then there is no way we can colorize it as original. But in recent years, lots of state of the art features have made this possible.
@@ -52,7 +52,7 @@ show(img)
  
 ```
  
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_4_0.png)
+![Dummy Show Function figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_4_0.png)
  
 ### Prepare Dataset
 For this problem, we need plenty of dataset and I am going to use dataset available publicly on Kaggle and other sources. For ease of hardware requirements, I am using google colab because I can have large storage and RAM along with GPU for training. Only main thing I am concerned about is the architecture and weight of the model file. So all the images downloaded on the COLAB kernel are not necessarily saved on drive.
@@ -369,25 +369,25 @@ for i in range(2):
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_25_0.png)
+![Custom Data Generator figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_25_0.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_25_1.png)
+![Custom Data Generator figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_25_1.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_25_2.png)
+![Custom Data Generator figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_25_2.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_25_3.png)
+![Custom Data Generator figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_25_3.png)
    
  
 * Keras Datagenerator allows us to write our own custom data generator and do our own stuff inside it.
@@ -627,14 +627,14 @@ history = model.fit(train_generator,
     881/881 [==============================] - 324s 350ms/step - loss: 0.0196 - val_loss: 0.0080    
     Epoch 00001: saving model to /content/drive/MyDrive/Messing Up With CNN/GRAY2RGB_01.h5
  
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_1.png)
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_2.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_1.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_2.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_3.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_3.png)
    
  
  
@@ -646,19 +646,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_5.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_5.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_6.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_6.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_7.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_7.png)
    
  
  
@@ -670,19 +670,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_9.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_9.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_10.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_10.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_11.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_11.png)
    
  
  
@@ -694,19 +694,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_13.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_13.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_14.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_14.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_15.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_15.png)
    
  
  
@@ -718,19 +718,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_17.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_17.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_18.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_18.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_19.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_19.png)
    
  
  
@@ -742,19 +742,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_21.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_21.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_22.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_22.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_23.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_23.png)
    
  
  
@@ -766,19 +766,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_25.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_25.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_26.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_26.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_27.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_27.png)
    
  
  
@@ -790,19 +790,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_29.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_29.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_30.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_30.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_31.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_31.png)
    
  
  
@@ -816,19 +816,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_33.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_33.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_34.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_34.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_35.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_35.png)
    
  
  
@@ -840,19 +840,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_37.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_37.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_38.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_38.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_39.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_39.png)
    
  
  
@@ -864,19 +864,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_41.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_41.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_42.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_42.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_43.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_43.png)
    
  
  
@@ -888,19 +888,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_45.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_45.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_46.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_46.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_47.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_47.png)
    
  
  
@@ -912,19 +912,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_49.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_49.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_50.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_50.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_51.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_51.png)
    
  
  
@@ -936,19 +936,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_53.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_53.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_54.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_54.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_55.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_55.png)
    
  
  
@@ -962,19 +962,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_57.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_57.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_58.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_58.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_59.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_59.png)
    
  
  
@@ -986,19 +986,19 @@ history = model.fit(train_generator,
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_61.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_61.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_62.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_62.png)
    
  
  
  
    
-![]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_63.png)
+![Train It figure]({{site.url}}/assets/messing-with-cnn/gray_rgb/output_34_63.png)
    
  
  
@@ -1582,18 +1582,18 @@ Instead of using these dataset, If we read some movie's frame for some thousands
  
 ### Why not read more?
 * [Gesture Based Visually Writing System Using OpenCV and Python]({{site.url}}/2020/08/01/gesture-based-visually-writing-system-using-opencv-and-python/)
-* [Gesture Based Visually Writing System: Adding Visual User Interface]({{site.url}}/2020/08/11/gesture-based-visually-writing-system-make-a-visual-user-interface/)
+* [Gesture Based Visually Writing System: Adding Visual User Interface]({{site.url}}/2020/08/10/gesture-based-visually-writing-system-make-a-visual-user-interface/)
 * [Gesture Based Visually Writing System: Adding Virtual Animationn, New Mode and New VUI]({{site.url}}/2020/08/14/gesture-based-visually-writing-system-adding-virtual-animation-new-mode-and-new-vui/)
-* [Gesture Based Visually Writing System: Add Slider, More Colors and Optimized OOP code]({{site.url}}/2020/08/21/gesture-based-visually-writing-system-add-slider-more-colors-and-optimized-code/)
-* [Gesture Based Visually Writing System: A Web App]({{site.url}}/2020/08/29/gesture-based-visually-writing-system-web-app/)
+* [Gesture Based Visually Writing System: Add Slider, More Colors and Optimized OOP code]({{site.url}}/2020/08/20/gesture-based-visually-writing-system-add-slider-more-colors-and-optimized-code/)
+* [Gesture Based Visually Writing System: A Web App]({{site.url}}/2020/08/28/gesture-based-visually-writing-system-web-app/)
 * [Contour Based Game: Break The Bricks]({{site.url}}/2020/08/16/contour-based-game-break-the-bricks/)
 * [Linear Regression from Scratch]({{site.url}}/2020/08/07/writing-a-linear-regression-class-from-scratch-using-python/)
 * [Writing Popular ML Optimizers from Scratch]({{site.url}}/2020/06/05/writing-popular-machine-learning-optimizers-from-scratch-on-python/)
-* [Feed Forward Neural Network from Scratch]({{site.url}}/2020/05/30/writing-a-deep-neural-network-from-scratch-on-python/)
+* [Feed Forward Neural Network from Scratch]({{site.url}}/2020/05/29/writing-a-deep-neural-network-from-scratch-on-python/)
 * [Convolutional Neural Networks from Scratch]({{site.url}}/2020/06/05/convolutional-neural-networks-from-scratch-on-python/)
-* [Writing a Simple Image Processing Class from Scratch]({{site.url}}/2020/05/30/image-processing-class-from-scratch-on-python/)
+* [Writing a Simple Image Processing Class from Scratch]({{site.url}}/2020/05/29/image-processing-class-from-scratch-on-python/)
 * [Deploying a RASA Chatbot on Android using Unity3d]({{site.url}}/2020/08/04/deploying-a-simple-rasa-chatbot-on-unity3d-project-to-make-a-chatbot-for-android-devices/)
-* [Naive Bayes for text classifications: Scratch to Framework]({{site.url}}/2020/03/04/text-classification-using-naive-bayes-scratch-to-the-framework/)
+* [Naive Bayes for text classifications: Scratch to Framework]({{site.url}}/2020/03/03/text-classification-using-naive-bayes-scratch-to-the-framework/)
 * [Simple OCR for Devanagari Handwritten Text]({{site.url}}/2020/02/25/building-ocr-for-devanagari-handwritten-character/)
  
  

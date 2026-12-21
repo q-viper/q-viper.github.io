@@ -14,6 +14,7 @@ tags:
     - tutorial
 header:
   teaser: assets/wsl_mysql/thumbnail.png
+description: "Configure Windows MySQL Server permissions, IPv4 networking, and firewall rules so WSL clients can connect."
 ---
 
 ## Connecting MySQL Server in Windows Machine from WSL
@@ -35,9 +36,9 @@ For me, I did first one.
 * Go to Settings -> Network and Internet -> Status -> View Hardware and connection properties. **Look for the name vEthernet (WSL)**. It will usually be on the bottom.
 * My looks like below. But I've shaded the addresses.
 
-![]({{site.url}}/assets/wsl_mysql/ipv4_address.png)
+![Ipv4 address]({{site.url}}/assets/wsl_mysql/ipv4_address.png)
 
-![]({{site.url}}/assets/wsl_mysql/ipv4_wsl.png)
+![Find IPv4 Address of WSL: ipv4 wsl]({{site.url}}/assets/wsl_mysql/ipv4_wsl.png)
 
 
 

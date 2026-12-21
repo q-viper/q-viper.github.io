@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Making Fractal Shapes with Python: Cantor Set, Koch Curve, and Sierpinski Triangle"
+title: "Making Fractal Shapes in Python with NumPy and Matplotlib"
 date: 2022-08-06 09:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -16,8 +16,8 @@ tags:
   - "Koch Curve"
   - "Sierpinski Triangle"
   - "Mathematics"
-description: "A beginner-friendly tutorial on making fractal shapes with Python, including the Middle Third Cantor Set, Von Koch Curve, and Sierpinski Triangle using NumPy and Matplotlib."
-excerpt: "Learn how to create fractal shapes in Python using NumPy and Matplotlib. This tutorial covers the Middle Third Cantor Set, Von Koch Curve, and Sierpinski Triangle with explanations and code."
+description: "Plot the Cantor Set, Von Koch Curve, and Sierpinski Triangle in Python using NumPy and Matplotlib."
+excerpt: "Plot the Cantor Set, Von Koch Curve, and Sierpinski Triangle in Python using NumPy and Matplotlib."
 header:
   teaser: assets/fractals/output_7_1.png
   og_image: assets/fractals/output_7_1.png
@@ -91,7 +91,7 @@ We use:
 
 While writing the original version of this blog, I was reading the book **Fractal Geometry: Mathematical Foundations and Applications**. So, I started with a classical fractal example from that book.
 
-|![]({{site.url}}/assets/fractals/middlec.png)|
+|![Middle Third Cantor Set: middlec]({{site.url}}/assets/fractals/middlec.png)|
 |:--:|
 |FRACTAL GEOMETRY Mathematical Foundations and Applications: Page XVIII|
 
@@ -149,7 +149,7 @@ n = 2
 
 This gives the two points that cut the line into three equal sections.
 
-![]({{site.url}}/assets/fractals/sectional.png)
+![Section Formula: sectional]({{site.url}}/assets/fractals/sectional.png)
 
 ## Section Formula in Python
 
@@ -307,7 +307,7 @@ The construction steps are:
 5. Treat every new segment as a line.
 6. Repeat the same process.
 
-|![]({{site.url}}/assets/fractals/intro.png)|
+|![Von Koch Curve: intro]({{site.url}}/assets/fractals/intro.png)|
 |:--:|
 |FRACTAL GEOMETRY Mathematical Foundations and Applications: Page XIX|
 

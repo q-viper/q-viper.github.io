@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Build a Weather SMS Bot in Python with AccuWeather, OpenWeather, Twilio, and Cron"
+title: "Build a Scheduled Weather SMS Bot in Python with Twilio"
 date: 2022-07-31 09:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -18,8 +18,8 @@ tags:
   - "Cron Job"
   - "API"
   - "Automation"
-description: "A beginner-friendly tutorial on building a Python weather SMS bot using AccuWeather, OpenWeather, Twilio, environment variables, and cron scheduling."
-excerpt: "Learn how to build a Python weather SMS bot that fetches forecast data from AccuWeather and OpenWeather, formats it into a short SMS, and sends it with Twilio on a schedule."
+description: "Build a Python weather SMS bot using AccuWeather, OpenWeather, Twilio, environment variables, and cron scheduling."
+excerpt: "Build a Python weather SMS bot using AccuWeather, OpenWeather, Twilio, environment variables, and cron scheduling."
 header:
   teaser: assets/weather_bot/flow.png
   og_image: assets/weather_bot/flow.png
@@ -77,7 +77,7 @@ Other scheduling options are also possible, such as:
 
 The project flow is shown below.
 
-![]({{site.url}}/assets/weather_bot/flow.png)
+![Flow]({{site.url}}/assets/weather_bot/flow.png)
 
 ## Tools Used
 
@@ -203,15 +203,15 @@ In the Twilio console, you can get:
 
 The trial setup looks like this.
 
-![]({{site.url}}/assets/weather_bot/trial.png)
+![Prepare Twilio Account: trial]({{site.url}}/assets/weather_bot/trial.png)
 
 Then choose the type of app and coding setup.
 
-![]({{site.url}}/assets/weather_bot/plan.png)
+![Prepare Twilio Account: plan]({{site.url}}/assets/weather_bot/plan.png)
 
 After that, the Twilio dashboard is shown.
 
-![]({{site.url}}/assets/weather_bot/dashboard.png)
+![Prepare Twilio Account: dashboard]({{site.url}}/assets/weather_bot/dashboard.png)
 
 ## Send First SMS from Twilio
 

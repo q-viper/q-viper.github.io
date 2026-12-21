@@ -10,9 +10,9 @@ tags:
   - Image Processing
 header:
   teaser: assets/trex-game/thumbnail-auto.png
+description: "Day 4 of #7DaysOfComputerVisionProjects: automate the Chrome T-Rex game using pure OpenCV image processing."
 ---
 
-# Playing Trex Game With Image Processing
 Hello everyone, in the last part, we used gestures to perform jump and duck but in this part, we will not use gestures. We will use only some image processing techniques and then let the code play it. But our code will not be any kind of Machine Learning code or algorithms.
 
 This blog is the part of the series [#7DaysOfComputerVisionProjects](https://www.youtube.com/playlist?list=PLUqDn7JaCwaTbqegRNfRZmBZSxiTtL8bE). Links to the blogs and videos of each projects are:

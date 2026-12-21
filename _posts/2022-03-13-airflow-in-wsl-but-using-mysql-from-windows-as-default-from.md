@@ -15,6 +15,7 @@ tags:
     - mysql
 header:
   teaser: assets/airflow_blog/scheduler.png
+description: "Configure Apache Airflow in WSL to use a Windows MySQL database instead of SQLite as its metadata backend."
 ---
 
 ## Introduction

@@ -11,6 +11,7 @@ tags:
     - plotly
 header:
   teaser: assets/stock_analysis/wcmgr1.png
+description: "Part 3 of Stock Market Analysis in Python: calculate rate of return, daily returns, and growth metrics."
 ---
 ## Introduction
 Interactive plot version of blog is available at [here]({{site.url}}/html_posts/python-for-stock-market-analysis-growth-rates.html).
@@ -143,7 +144,7 @@ mdf["ror"] = 100*(mdf.Close-mdf.Close.tolist()[0])/mdf.Close.tolist()[0]
 mdf.iplot(kind="line", x="Date",y="ror", title="Rate of Return")
 ```
 
-![]({{site.url}}/assets/stock_analysis/ror1.png)
+![Rate of Return: ror1]({{site.url}}/assets/stock_analysis/ror1.png)
 
 Looking over above plot, the rate of return is more than 100K and it is not much useful for new buyers. New buyers might need to look into latest data's ROR or ROR from last few years only. Or even from some period.
 
@@ -164,7 +165,7 @@ for idx in [idxs[i-window:i] for i in range(window, len(idxs)+1)]:
 mdf.iplot(kind="line", x="Date", y=[f"wror_{window}"])
 ```
 
-![]({{site.url}}/assets/stock_analysis/wror.png)
+![Windowed ROR: weekly rate of return]({{site.url}}/assets/stock_analysis/wror.png)
 
 
 Now it is making little bit more sense.
@@ -301,7 +302,7 @@ fig.update_yaxes(title_text="MOM Growth Rate Closing Price", secondary_y=True)
 fig.show()
 ```
 
-![]({{site.url}}/assets/stock_analysis/mom1.png)
+![Month Over Month (MOM) Growth Rate: mom1]({{site.url}}/assets/stock_analysis/mom1.png)
 
 Looking over the data of last 100 months, we have used MOM closing price on the primary y axis while MOM growth rate is on secondary y axis. The Growth rate does not seem to be increasing but is fluctuating.
 
@@ -328,7 +329,7 @@ mdf["cmgr"] = ((mdf.Close  / mdf.Close[0]) ** (1/mdf["n"]) - 1) * 100
 mdf.iplot(kind="line", x="Date", y="cmgr", title=f"CMGR % of AAPL")
 ```
 
-![]({{site.url}}/assets/stock_analysis/cmgr1.png)
+![Simple CGR: cmgr1]({{site.url}}/assets/stock_analysis/cmgr1.png)
 
 Looking over the above plot, there seems to have huge loss in closing price before 1990 but looking over the latest dates, there seems to be having positive but low growth rates.
 
@@ -351,7 +352,7 @@ for idx in [idxs[i-window:i] for i in range(window, len(idxs)+1)]:
 mdf.iplot(kind="line", x="Date", y=[f"wcmgr_{window}", "cmgr"])
 ```
 
-![]({{site.url}}/assets/stock_analysis/wcmgr1.png)
+![Windowed CMGR: wcmgr1]({{site.url}}/assets/stock_analysis/wcmgr1.png)
 
 Looking over the above plot, one can make some sense like:
 * The overall simple CMGR is increasing slowly.
@@ -398,7 +399,7 @@ fig.update_yaxes(title_text="YoY Growth Rate Closing Price", secondary_y=True)
 fig.show()
 ```
 
-![]({{site.url}}/assets/stock_analysis/yoy1.png)
+![Year over Year (YoY) Growth Rate: yoy1]({{site.url}}/assets/stock_analysis/yoy1.png)
 
 Looking over the plot above, YoYGR seems to be increasing but what about Compounding Growth?
 
@@ -414,7 +415,7 @@ adf["cagr"] = ((adf.Close  / adf.Close[0]) ** (1/adf["n"]) - 1) * 100
 adf.iplot(kind="line", x="Date", y="cagr", title=f"CAGR % of AAPL")
 ```
 
-![]({{site.url}}/assets/stock_analysis/cagr1.png)
+![Simple CAGR: cagr1]({{site.url}}/assets/stock_analysis/cagr1.png)
 
 
 CAGR Seems to be increasing but CMGR did not give us an insight as strong as this one. Since CMGR looks over only month's data, growth rate could be small in that little time.
@@ -435,7 +436,7 @@ for idx in [idxs[i-window:i] for i in range(window, len(idxs)+1)]:
 adf.iplot(kind="line", x="Date", y=[f"wcagr_{window}", "cagr"])
 ```
 
-![]({{site.url}}/assets/stock_analysis/wcagr1.png)
+![Windowed CAGR: wcagr1]({{site.url}}/assets/stock_analysis/wcagr1.png)
 
 
 Using a window gave us pretty bad result but it might be because our window is small.
@@ -453,7 +454,7 @@ for idx in [idxs[i-window:i] for i in range(window, len(idxs)+1)]:
 adf.iplot(kind="line", x="Date", y=[f"wcagr_{window}", "cagr"])
 ```
 
-![]({{site.url}}/assets/stock_analysis/wcagr2.png)
+![Windowed CAGR: wcagr2]({{site.url}}/assets/stock_analysis/wcagr2.png)
 
 
 Now it is nearly identical to the CAGR. If we kept adding window size, it will eventually become a CAGR.

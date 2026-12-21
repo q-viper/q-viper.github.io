@@ -13,6 +13,7 @@ tags:
     - tutorial
 header:
   teaser: assets/airflow_blog/graph_task.png
+description: "Generate dynamic tasks inside an Apache Airflow DAG using loops and TaskGroup patterns."
 ---
 
 This blog is a continuation of previous blog **[Getting Started With Airflow in WSL]({{site.url}}/2021/12/01/running-airflow-in-wsl-and-getting-started-with-it/)**.
@@ -131,11 +132,11 @@ Going over a UI, we could see something like below:
 
 Tree View
 
-![]({{site.url}}/assets/airflow_blog/graph_view_loop.png)
+![Validate File: validatetasks.py: graph view loop]({{site.url}}/assets/airflow_blog/graph_view_loop.png)
 
 Graph View
 
-![]({{site.url}}/assets/airflow_blog/dynamic_task_loop.png)
+![Validate File: validatetasks.py: dynamic task loop]({{site.url}}/assets/airflow_blog/dynamic_task_loop.png)
 
 Tweaking it little bit to make it look more logical and friendly. Inside `my_dag.py`, 
 
@@ -159,7 +160,7 @@ def my_dag():
 
 What we basically did is, made a dynamic task according to the name of database from dictionary and made it run after a `start` task. `start` task is a dummy task that does nothing and it is here just to combine 3 different tasks. Now our graph looks like:
 
-![]({{site.url}}/assets/airflow_blog/dynamic_with_dummy.png)
+![Validate File: validatetasks.py: dynamic with dummy]({{site.url}}/assets/airflow_blog/dynamic_with_dummy.png)
 
 Which is much more readable and pleasing to see.
 

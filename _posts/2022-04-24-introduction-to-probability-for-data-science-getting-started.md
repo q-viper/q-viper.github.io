@@ -11,6 +11,7 @@ tags:
     - statistics
 # header:
 #   teaser: assets/timeseries_analysis/modeling/output_50_0.png
+description: "Introduction to core probability rules and intuition for data science beginners."
 ---
 
 ## Introduction

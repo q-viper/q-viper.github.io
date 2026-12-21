@@ -10,6 +10,7 @@ tags:
     - python
 header:
   teaser: assets/pyscript/hello.png
+description: "Run Python scripts and plot visualizations directly inside HTML pages using PyScript."
 ---
 
 Pyscript is a JS library that allows us to write and run Python code on HTML web pages.  In this blog, we will explore PyScript for running Python codes inside our HTML files. It is quite easy to do so. How it works under the hood is not what is being focused on here but what can we do will be. For docs, please visit [here](https://github.com/pyscript/pyscript).
@@ -32,7 +33,7 @@ Pyscript is a JS library that allows us to write and run Python code on HTML web
 
 Opening above HTML in browser will show like below:
 
-![]({{site.url}}/assets/pyscript/hello.png)
+![First Program: hello]({{site.url}}/assets/pyscript/hello.png)
 
 ## Importing Default Package
 
@@ -47,7 +48,7 @@ print(f"Random: {random.randint(100,200)}")
 
 Output will be something like below:
 
-![]({{site.url}}/assets/pyscript/random.png)
+![Importing Default Package: random]({{site.url}}/assets/pyscript/random.png)
 
 ## Importing External Libraries
 Let's import NumPy. It is not possible to import them by default as they are not installed. Hence we need to include them in the environment section like below.
@@ -87,7 +88,7 @@ fig
 
 It will take a little bit to see the result like below:
 
-![]({{site.url}}/assets/pyscript/scatter.png)
+![Importing External Libraries: scatter]({{site.url}}/assets/pyscript/scatter.png)
 
 ### Pandas Dataframe
 Just like we used NumPy above, we can include pandas too and let's see it in action.
@@ -132,7 +133,7 @@ df
 </html>
 ```
 
-![]({{site.url}}/assets/pyscript/pandas.png)
+![Pandas]({{site.url}}/assets/pyscript/pandas.png)
 
 ## Live Code Editor
 We can even have our own code editor in the browser using PyScript. It can be done by using the tag `<py-repl>`. Let's see it in action.
@@ -159,10 +160,10 @@ We can even have our own code editor in the browser using PyScript. It can be do
 
 We can see something like below in a browser:
 
-![]({{site.url}}/assets/pyscript/repl.png)
+![Live Code Editor: REPL]({{site.url}}/assets/pyscript/repl.png)
 
 What is interesting is that we can run code by shift+enter just like in Jupyter Notebook.
 
-![]({{site.url}}/assets/pyscript/repl_hello.png)
+![Live Code Editor: repl hello]({{site.url}}/assets/pyscript/repl_hello.png)
 
 For more content like this one, please subscribe to our [newsletter](https://dataqoil.com/newsletter/).

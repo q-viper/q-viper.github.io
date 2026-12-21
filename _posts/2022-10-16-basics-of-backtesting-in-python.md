@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Stock Backtesting in Python: Beginner Guide with Backtesting.py, yfinance, SMA, EMA, and PPO"
+title: "Stock Backtesting in Python with Backtesting.py"
 date: 2022-10-16 01:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -18,8 +18,8 @@ tags:
   - "PPO indicator"
   - "Algorithmic trading"
   - "Trading strategy"
-description: "A beginner-friendly tutorial on stock backtesting in Python using yfinance and Backtesting.py, including SMA crossover, EMA crossover, stop loss, take profit, and PPO strategies."
-excerpt: "Learn the basics of stock backtesting in Python with yfinance, pandas, Backtesting.py, SMA crossover, EMA crossover, stop loss, take profit, and PPO examples."
+description: "Backtest stock strategies in Python with yfinance and Backtesting.py using SMA, EMA, stop loss, and PPO rules."
+excerpt: "Backtest stock strategies in Python with yfinance and Backtesting.py using SMA, EMA, stop loss, and PPO rules."
 header:
   teaser: assets/backtesting/bt14.png
   og_image: assets/backtesting/bt14.png

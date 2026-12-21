@@ -13,11 +13,11 @@ tags:
     - kmedoids
 header:
   teaser: assets/streamlit_blog/clustering/kmeans1.png
+description: "Part 2: Add K-Means and K-Medoids clustering controls to a Streamlit and Plotly data dashboard."
 ---
 
 This is a continuation of our previous blog entitled as **[Creating Data Dashboards With Streamlit and Python](https://dataqoil.com/2022/02/20/creating-data-dashboards-with-plotly-in.streamlit/)**.
 
-# Adding A Clustering Functionality 
 Before diving into the clustering functionality in our existing app, please make sure you are following previous part. Or you can grab all the codes from below:
 
 ```python
@@ -294,13 +294,13 @@ fig.update_layout(layout)
 fig.show()
     
 ```
-![]({{site.url}}/assets/streamlit_blog/clustering/kmean1.png)
+![Algorithm: kmean1]({{site.url}}/assets/streamlit_blog/clustering/kmean1.png)
 
-![]({{site.url}}/assets/streamlit_blog/clustering/kmean2.png)
+![Algorithm: kmean2]({{site.url}}/assets/streamlit_blog/clustering/kmean2.png)
 
-![]({{site.url}}/assets/streamlit_blog/clustering/kmean3.png)
+![Algorithm: kmean3]({{site.url}}/assets/streamlit_blog/clustering/kmean3.png)
 
-![]({{site.url}}/assets/streamlit_blog/clustering/elbow1.png)
+![Algorithm: elbow1]({{site.url}}/assets/streamlit_blog/clustering/elbow1.png)
 
 While choosing a best value of clusters or K, we should look into the last plot, an elbow curve. The best optimal value of K is the value from where our inertia starts to decrease slowly. Also, as we can see the colors of markers are not that cool which can be changed with below values. For that purpose, we will select a random color from the list of supported colors by plotly. [Please follow this comment for more about it](https://community.plotly.com/t/plotly-colours-list/11730/6). A new Python file `colors.py` is created and below code is added on it. And we will use it later on.
 
@@ -416,11 +416,11 @@ fig=go.Figure(data=go.Data([performance]))
 fig.update_layout(layout)
 fig.show()
 ```
-![]({{site.url}}/assets/streamlit_blog/clustering/kmpca1.png)
-![]({{site.url}}/assets/streamlit_blog/clustering/kmpca2.png)
-![]({{site.url}}/assets/streamlit_blog/clustering/kmpca3.png)
-![]({{site.url}}/assets/streamlit_blog/clustering/kmpca4.png)
-![]({{site.url}}/assets/streamlit_blog/clustering/kmpca5.png)
+![Using PCA for Feature Reduction: kmpca1]({{site.url}}/assets/streamlit_blog/clustering/kmpca1.png)
+![Using PCA for Feature Reduction: kmpca2]({{site.url}}/assets/streamlit_blog/clustering/kmpca2.png)
+![Using PCA for Feature Reduction: kmpca3]({{site.url}}/assets/streamlit_blog/clustering/kmpca3.png)
+![Using PCA for Feature Reduction: kmpca4]({{site.url}}/assets/streamlit_blog/clustering/kmpca4.png)
+![Using PCA for Feature Reduction: kmpca5]({{site.url}}/assets/streamlit_blog/clustering/kmpca5.png)
 
 ### Adding K Means on Streamlit App
 Starting from previous streamlit code of ours, we will modify it to add new features.
@@ -770,7 +770,7 @@ if mode=="Clustering":
 
 We should be seeing something like below on our APP:
 
-![]({{site.url}}/assets/streamlit_blog/clustering/kmeans1.png)
+![Adding K Means on Streamlit App: kmeans1]({{site.url}}/assets/streamlit_blog/clustering/kmeans1.png)
 
 
 ## K Medoids Clustering
@@ -965,7 +965,7 @@ To use KMedoids, we should import KMedoids as `from sklearn_extra.cluster import
 ```
 
 We should be seeing something like below:
-![]({{site.url}}/assets/streamlit_blog/clustering/kmedoids1.png)
+![KMedoids to Streamlit App: kmedoids1]({{site.url}}/assets/streamlit_blog/clustering/kmedoids1.png)
 
 ## Making it little bit dynamic
 We could do this by making a class with respect to the selected value of calg and we do not need to have if/else to make a clustering class.

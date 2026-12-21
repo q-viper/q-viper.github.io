@@ -11,6 +11,7 @@ tags:
   - image compression
 header:
   teaser: assets/rle/rle.jpg
+description: "Implement lossless Run Length Encoding (RLE) image compression and decoding from scratch in Python."
 ---
  
 Run Length Encoding is one of the image compression algorithms that is lossless. So let's get started.
@@ -191,7 +192,7 @@ Now to decompress it,
  
 ### Encode Function
 Let's write a function for it. I will be using the below image.
-![]({{site.url}}/assets/rle/bg20.PNG)
+![Encode Function: sample grayscale background image]({{site.url}}/assets/rle/bg20.PNG)
  
  
 ```python
@@ -436,7 +437,7 @@ Can I compress RGB Image with this technique? Well that part is yet to be tried.
 ## RLE on RGB image
  
 I will be using the image below.
-![]({{site.url}}/assets/rle/scene.jpg)
+![RLE on RGB image: scene]({{site.url}}/assets/rle/scene.jpg)
 The image is 2576 by 1188 and 640KB.
  
  

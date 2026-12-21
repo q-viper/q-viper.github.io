@@ -10,9 +10,9 @@ tags:
   - Image Processing
 header:
   teaser: assets/trex-game/thumbnail-gest.png
+description: "Day 3 of #7DaysOfComputerVisionProjects: play the Chrome T-Rex game using finger gestures tracked by MediaPipe."
 ---
 
-# Play Trex Game on Chrome By Gesture Using OpenCV and Mediapipe
 Hello there surfer! 
 Since few days, I am thinking about some cool projects that can be done within some hours using Mediapipe and OpenCV in Python.
 In this blog, I am writing about how can we play the popular trex game by only moving our fingers in front of the camera. Many of us have played this game but none of us were interested to play. 🤣🤦‍♂️🤦‍♂️ Well in this blog, we are going to play with with full intention.

@@ -14,6 +14,7 @@ tags:
   - opencv
   - python computer vision
   - drawing
+description: "Draw basic geometric shapes from scratch in Python using NumPy arrays and visualize them with Matplotlib."
 ---
 **Contents**
 * TOC
@@ -26,7 +27,7 @@ Now in this series of tasks, I am going to tackle some of the interesting image 
 Also, I have to mention the awesome book named <b> The Journey of X: A Guided Tour of Mathematics by Steven Strogatz.</b> Author really has a great way of describing the mathematical terms and I have learned a lot of concepts on Mathematics from there. And the author also introduced the awesome book <b>The Housekeeper and the Professor</b>.
  
 The method I am including here will be added to the previous Image Processing Class (which is also given below) I have used to do Convolution and Colorspace changes. So it will be helpful to view that one also.
-* [Writing an Image Processing Class from Scratch on Python]({{site.url}}/2020/05/30/image-processing-class-from-scratch-on-python/)
+* [Writing an Image Processing Class from Scratch on Python]({{site.url}}/2020/05/29/image-processing-class-from-scratch-on-python/)
  
 ## What will I do here?
 * Using primary-grade mathematics, I will start drawing simple geometrical shapes on python and compare them with OpenCV's own methods.
@@ -328,7 +329,7 @@ Let me explain a little bit about the code above.
         * If the angle is greater than 90 then fill the 2nd quadrant with color
         * If the angle is greater than 0 then fill 1st quadrant with color
  
-![png]({{site.url}}/assets/drawing-scratch/circle fill.png)
+![png]({{site.url}}/assets/drawing-scratch/circle%20fill.png)
  
 ### Compare it with OpenCV's Circle
 Before comparing with OpenCV, let's have a clear understanding of the 2d graph plane and the image plane. The image plane starts from the top left side but the 2d graph plane starts from the center upwards. Hence in order to compare our circle, we have to change the center value (in this case).
@@ -1097,10 +1098,10 @@ In the meantime how about looking over some of mine works or [newsletter](https:
 ### Why not read more?
 * [Linear Regression from Scratch]({{site.url}}/2020/08/07/writing-a-linear-regression-class-from-scratch-using-python/)
 * [Writing Popular ML Optimizers from Scratch]({{site.url}}/2020/06/05/writing-popular-machine-learning-optimizers-from-scratch-on-python/)
-* [Feed Forward Neural Network from Scratch]({{site.url}}/2020/05/30/writing-a-deep-neural-network-from-scratch-on-python/)
+* [Feed Forward Neural Network from Scratch]({{site.url}}/2020/05/29/writing-a-deep-neural-network-from-scratch-on-python/)
 * [Convolutional Neural Networks from Scratch]({{site.url}}/2020/06/05/convolutional-neural-networks-from-scratch-on-python/)
-* [Writing a Simple Image Processing Class from Scratch]({{site.url}}/2020/05/30/image-processing-class-from-scratch-on-python/)
+* [Writing a Simple Image Processing Class from Scratch]({{site.url}}/2020/05/29/image-processing-class-from-scratch-on-python/)
 * [Deploying a RASA Chatbot on Android using Unity3d]({{site.url}}/2020/08/04/deploying-a-simple-rasa-chatbot-on-unity3d-project-to-make-a-chatbot-for-android-devices/)
 * [Gesture Based Visually Writing System Using OpenCV and Python]({{site.url}}/2020/08/01/gesture-based-visually-writing-system-using-opencv-and-python/)
-* [Naive Bayes for text classifications: Scratch to Framework]({{site.url}}/2020/03/04/text-classification-using-naive-bayes-scratch-to-the-framework/)
+* [Naive Bayes for text classifications: Scratch to Framework]({{site.url}}/2020/03/03/text-classification-using-naive-bayes-scratch-to-the-framework/)
 * [Simple OCR for Devanagari Handwritten Text]({{site.url}}/2020/02/25/building-ocr-for-devanagari-handwritten-character/)

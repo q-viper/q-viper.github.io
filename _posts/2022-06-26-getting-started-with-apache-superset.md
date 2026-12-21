@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Getting Started with Apache Superset: Build a COVID-19 Data Dashboard with Docker, WSL, MySQL, and CSV Data"
+title: "Getting Started with Apache Superset and COVID-19 Data"
 date: 2022-06-26 09:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -17,8 +17,8 @@ tags:
   - "CSV"
   - "Data Visualization"
   - "Business Intelligence"
-description: "A beginner-friendly guide to getting started with Apache Superset by installing it, connecting a database, uploading COVID-19 CSV data, creating charts, and building a dashboard."
-excerpt: "Learn how to get started with Apache Superset and build a COVID-19 dashboard using CSV data, MySQL, time-series charts, bar charts, map charts, and dashboard layout tools."
+description: "Install Apache Superset with Docker or WSL, connect CSV or MySQL data, and build an interactive COVID-19 dashboard."
+excerpt: "Install Apache Superset with Docker or WSL, connect CSV or MySQL data, and build an interactive COVID-19 dashboard."
 header:
   teaser: assets/apache_superset/covid-dashboard.jpg
   og_image: assets/apache_superset/covid-dashboard.jpg
@@ -282,11 +282,11 @@ If everything works, Apache Superset should be available in the browser.
 
 Login page:
 
-![]({{site.url}}/assets/apache_superset/as_login.png)
+![Opening the First Dashboard: as login]({{site.url}}/assets/apache_superset/as_login.png)
 
 After entering the username and password, the home page may look like this:
 
-![]({{site.url}}/assets/apache_superset/as_init.png)
+![Opening the First Dashboard: as init]({{site.url}}/assets/apache_superset/as_init.png)
 
 The exact UI may look different depending on the Superset version, but the main ideas are the same.
 
@@ -329,7 +329,7 @@ or depending on the version:
 Data → Databases
 ```
 
-![]({{site.url}}/assets/apache_superset/add_db.png)
+![Choosing a Database: add db]({{site.url}}/assets/apache_superset/add_db.png)
 
 For this project, I used MySQL.
 
@@ -379,7 +379,7 @@ Do not hardcode real passwords in blog posts or public repositories.
 
 Create a connection in Superset:
 
-![]({{site.url}}/assets/apache_superset/mysql_con.png)
+![Create a MySQL Database: MySQL connection]({{site.url}}/assets/apache_superset/mysql_con.png)
 
 Click **Test Connection** before saving.
 
@@ -417,7 +417,7 @@ Enable:
 Allow file uploads to database
 ```
 
-![]({{site.url}}/assets/apache_superset/allow_upload.png)
+![Allow CSV Uploads: allow upload]({{site.url}}/assets/apache_superset/allow_upload.png)
 
 Save the database connection.
 
@@ -425,7 +425,7 @@ Save the database connection.
 
 Apache Superset can work with different data sources and formats.
 
-![]({{site.url}}/assets/apache_superset/as_data.png)
+![Choosing Data: as data]({{site.url}}/assets/apache_superset/as_data.png)
 
 For this project, we will upload a CSV file.
 
@@ -441,7 +441,7 @@ Steps:
 
 Upload page:
 
-![]({{site.url}}/assets/apache_superset/upload.png)
+![Choosing Data: upload]({{site.url}}/assets/apache_superset/upload.png)
 
 The original dataset had many rows and columns, so upload took some time.
 
@@ -455,7 +455,7 @@ LIMIT 10;
 
 If data is uploaded successfully, Superset should show the dataset.
 
-![]({{site.url}}/assets/apache_superset/data.png)
+![Data]({{site.url}}/assets/apache_superset/data.png)
 
 ## Clean Important Columns
 
@@ -490,7 +490,7 @@ Steps:
 4. sync columns from source
 5. save
 
-![]({{site.url}}/assets/apache_superset/sync.png)
+![Sync]({{site.url}}/assets/apache_superset/sync.png)
 
 This helps Superset detect updated column types.
 
@@ -506,7 +506,7 @@ Steps:
 4. choose a time-series chart type
 5. click **Create New Chart**
 
-![]({{site.url}}/assets/apache_superset/chart.png)
+![Chart]({{site.url}}/assets/apache_superset/chart.png)
 
 Rename the chart from `Untitled` to:
 
@@ -514,7 +514,7 @@ Rename the chart from `Untitled` to:
 Cases Trend
 ```
 
-![]({{site.url}}/assets/apache_superset/init_chart.png)
+![Making a Time-Series Chart: init chart]({{site.url}}/assets/apache_superset/init_chart.png)
 
 In the chart settings:
 
@@ -526,7 +526,7 @@ In the chart settings:
 
 Run the query.
 
-![]({{site.url}}/assets/apache_superset/trend_1.png)
+![Making a Time-Series Chart: trend 1]({{site.url}}/assets/apache_superset/trend_1.png)
 
 ## Filter Country-Level Data
 
@@ -538,7 +538,7 @@ Add filter:
 continent IS NOT NULL
 ```
 
-![]({{site.url}}/assets/apache_superset/filtered.png)
+![Filter Country-Level Data: filtered]({{site.url}}/assets/apache_superset/filtered.png)
 
 This removes rows such as:
 
@@ -588,7 +588,7 @@ Because `total_deaths` is cumulative. The latest value is usually the maximum va
 
 Result:
 
-![]({{site.url}}/assets/apache_superset/death_bar.png)
+![Create a Bar Chart: death bar]({{site.url}}/assets/apache_superset/death_bar.png)
 
 ## Create a Map Chart
 
@@ -603,7 +603,7 @@ Possible settings:
 
 Result:
 
-![]({{site.url}}/assets/apache_superset/death_map.png)
+![Create a Map Chart: death map]({{site.url}}/assets/apache_superset/death_map.png)
 
 Map charts may require country codes or proper geographic fields depending on the Superset version and chart plugin.
 
@@ -617,7 +617,7 @@ Go to:
 Dashboards → + Dashboard
 ```
 
-![]({{site.url}}/assets/apache_superset/dashboard.png)
+![Dashboard]({{site.url}}/assets/apache_superset/dashboard.png)
 
 Give the dashboard a name, such as:
 
@@ -627,7 +627,7 @@ COVID-19 Dashboard
 
 Then edit the dashboard and drag charts into the layout.
 
-![]({{site.url}}/assets/apache_superset/dashboard_added.png)
+![Creating a Dashboard: dashboard added]({{site.url}}/assets/apache_superset/dashboard_added.png)
 
 Arrange the charts as needed.
 
@@ -643,7 +643,7 @@ You can add:
 
 The final dashboard can look like this:
 
-![]({{site.url}}/assets/apache_superset/covid-dashboard.jpg)
+![Creating a Dashboard: covid dashboard]({{site.url}}/assets/apache_superset/covid-dashboard.jpg)
 
 ## Add Dashboard Filters
 
@@ -665,7 +665,7 @@ Superset can export dashboard images depending on the setup and enabled features
 
 In the original post, I downloaded the dashboard as an image.
 
-![]({{site.url}}/assets/apache_superset/covid-dashboard.jpg)
+![Export Dashboard Image: covid dashboard]({{site.url}}/assets/apache_superset/covid-dashboard.jpg)
 
 For automated screenshots or scheduled reports, Superset may need browser automation dependencies and additional configuration.
 

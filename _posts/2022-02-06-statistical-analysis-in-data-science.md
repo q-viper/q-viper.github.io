@@ -11,9 +11,9 @@ tags:
     - statistical test
 header:
   teaser: assets/statistical_analysis/plot3.png
+description: "Walkthrough of descriptive and inferential statistics concepts used in exploratory data analysis."
 ---
 
-# What is Statistical Analysis in Data Science?
 
 This blog starts from definition to explaining and experimenting with different part of statistics. Originally published at [dataqoil.com](https://dataqoil.com).
 
@@ -97,7 +97,7 @@ Lets see the distribution of the age of the passengers.
 df.Age.iplot(kind="hist")
 ```
 
-![]({{site.url}}/assets/statistical_analysis/plot0.png)
+![Frequency Distribution of Numerical Data figure]({{site.url}}/assets/statistical_analysis/plot0.png)
 
 
 
@@ -110,7 +110,7 @@ Lets see the frequency distribution of gender.
 ```python
 df.Sex.iplot(kind="hist")
 ```
-![]({{site.url}}/assets/statistical_analysis/plot1.png)
+![Frequency Distribution of Categorical Data figure]({{site.url}}/assets/statistical_analysis/plot1.png)
 
 
 As expected, data is shown in categorical counts.
@@ -308,7 +308,7 @@ Looking over above output, we can say that the most density of the data is from 
 df.Age.iplot(kind="box")
 ```
 
-![]({{site.url}}/assets/statistical_analysis/plot2.png)
+![Percentiles figure]({{site.url}}/assets/statistical_analysis/plot2.png)
 
 
 The box plot often gives us how much the data contains the outliers. The bars in the plot represents max, q3, median, q1, min from top to the bottom. Another variant of looking over these density is via dense plot.
@@ -413,7 +413,7 @@ df.corr().iplot(kind="heatmap")
 ```
 
 
-![]({{site.url}}/assets/statistical_analysis/plot3.png)
+![Correlation and Covariance figure]({{site.url}}/assets/statistical_analysis/plot3.png)
 
 Looking over the heatmap above, we can conclude that, 
 * positive correlation between Age and Fare,
@@ -624,7 +624,7 @@ The coefficient returns a value between -1 and 1 that represents the limits of c
 
 A formula is:
 
-![](https://wikimedia.org/api/rest_v1/media/math/render/svg/0a96c914bb811b84698b4d4118794cf4c8167ca7)
+![Pearson's r Test figure](https://wikimedia.org/api/rest_v1/media/math/render/svg/0a96c914bb811b84698b4d4118794cf4c8167ca7)
 *From Wikipedia*
 
 Lets compare whethere there is any relationship between fare and the age of passenger.
@@ -652,7 +652,7 @@ Two variables may be related by a nonlinear relationship, such that the relation
 
 Pearson correlation assumes the data is normally distributed. However, Spearman does not make any assumption on the distribution of the data. That is the main difference between these two.
 
-![](https://wikimedia.org/api/rest_v1/media/math/render/svg/ee94267b983c2f16be1d3c61556e264762d5cba9)
+![Spearman’s Correlation: Non-Linear Relationship between two variables. figure](https://wikimedia.org/api/rest_v1/media/math/render/svg/ee94267b983c2f16be1d3c61556e264762d5cba9)
 *From Wikipedia*
 
 

@@ -3,6 +3,7 @@ title: Beginning of my blogging journey.
 date: 2020-02-25T05:34:09+05:45
 categories:
   - blog
+description: "My first post introducing why I started this personal tech blog to share machine learning, computer vision, and coding notes."
 ---
 **Contents**
 * TOC

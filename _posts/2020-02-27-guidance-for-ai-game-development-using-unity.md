@@ -11,6 +11,7 @@ tags:
   - unity asset store
   - unity learning
   - unity student partner
+description: "Beginner notes on getting started with reinforcement learning and AI game development in Unity."
 ---
 **Contents**
 * TOC

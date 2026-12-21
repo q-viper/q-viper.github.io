@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Build an Image Size Reducer Web App in Python with Streamlit, Pillow, OpenCV, and NumPy"
+title: "Build an Image Size Reducer App in Python with Streamlit"
 date: 2022-08-14 02:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -17,8 +17,8 @@ tags:
   - "Image Processing"
   - "Web App"
   - "Image Compression"
-description: "A beginner-friendly tutorial on building an image size reducer web app in Python using Streamlit, Pillow, OpenCV, and NumPy, with image upload, resize controls, preview, temporary file cleanup, and download support."
-excerpt: "Learn how to build an image size reducer web app in Python with Streamlit. Upload an image, view its dimensions and file size, resize it with custom height and width, and download the reduced image."
+description: "Build a Streamlit web app in Python with Pillow and OpenCV to inspect, resize, preview, and download smaller images."
+excerpt: "Build a Streamlit web app in Python with Pillow and OpenCV to inspect, resize, preview, and download smaller images."
 header:
   teaser: assets/image_tool/demo.png
   og_image: assets/image_tool/demo.png
@@ -87,7 +87,7 @@ Instead of depending on an external website, we can create our own tool and cont
 
 Since this project is still in the beginning, it is a good idea to keep the structure simple but clean.
 
-![]({{site.url}}/assets/image_tool/proj_str.png)
+![Project structure]({{site.url}}/assets/image_tool/proj_str.png)
 
 A possible project structure is:
 

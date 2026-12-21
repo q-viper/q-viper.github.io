@@ -15,8 +15,8 @@ tags:
   - Game Development
   - rasa
   - unity3d
+description: "Train a simple RASA chatbot and connect it to a Unity3D Android app over a REST webhook."
 ---
-# Creating a Chatbot on Android Using Unity3d and RASA
 I might stop writing new blogs on this site so please visit [dataqoil.com](https://dataqoil.com) for more cool kinds of stuff.
 
 **Contents**
@@ -466,11 +466,11 @@ public class HTTPTest : MonoBehaviour
 
 Thank you so much for reading out. And I am still unsure that this blog has some errors. SO if you have any query about this project, please leave a comment or you can find me on Twitter as [QuassarianViper](https://www.twitter.com/QuassarianViper). 
 
-# What next?
+## What next?
 * Building a text based game using Chatbot.
 * Handling buttons, images, carousels etc.
 
-# Don't forget to check out
+## Don't forget to check out
 * [Gesture Based Visually Writing System Usin OpenCv and Python]({{site.url}}/2020/08/01/gesture-based-visually-writing-system-using-opencv-and-python/)
 * [Convolutional Neural Networks from Scratch Usin Python]({{site.url}}/2020/06/05/convolutional-neural-networks-from-scratch-on-python/)
 

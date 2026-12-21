@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Beyond EDA: Taking Exploratory Data Analysis into Machine Learning Modelling with Python"
+title: "Beyond EDA: From Data Analysis to ML Models in Python"
 date: 2022-06-11 09:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -17,8 +17,8 @@ tags:
   - "Classification"
   - "Neural Networks"
   - "IoT Data"
-description: "A beginner-friendly guide on moving beyond exploratory data analysis into machine learning modelling using Python, pandas, scikit-learn, clustering, regression, classification, and neural networks."
-excerpt: "Learn how to use insights from EDA to build machine learning models in Python. This tutorial covers K-Means, K-Medoids, linear regression, voting regression, logistic regression, decision trees, and neural networks on IoT telemetry data."
+description: "Turn exploratory data analysis into machine learning models in Python using scikit-learn clustering, regression, and classifiers."
+excerpt: "Turn exploratory data analysis into machine learning models in Python using scikit-learn clustering, regression, and classifiers."
 header:
   teaser: assets/beyond_eda/output_29_0.png
   og_image: assets/beyond_eda/output_29_0.png
@@ -46,7 +46,7 @@ After we understand the data, we often want to use that knowledge for modelling.
 
 This post is a continuation of the earlier blog:
 
-- [A General Way of Doing EDA](https://q-viper.github.io/2022/05/22/a-general-way-to-perform-eda/)
+- [A General Way of Doing EDA](https://q-viper.github.io/2022/05/29/a-general-way-to-perform-eda/)
 
 In the previous post, we explored an IoT telemetry dataset. In this post, we will take that EDA knowledge and move toward **machine learning modelling**.
 
@@ -649,7 +649,7 @@ A neural network learns by:
 
 The simplest neural network is related to the idea of a perceptron.
 
-![](https://images.deepai.org/glossary-terms/perceptron-6168423.jpg)
+![Neural Network Regression: perceptron 6168423](https://images.deepai.org/glossary-terms/perceptron-6168423.jpg)
 
 Referenced from [deepai.org](https://deepai.org).
 

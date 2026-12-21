@@ -1,7 +1,8 @@
 ---
-title: "How Can a Server Referee a Puzzle It Is Not Allowed to See? Building OneImage.fyi"
+title: "OneImage.fyi: Multiplayer Puzzles With Encrypted Images"
 date: 2026-12-14 11:15:00 +0100
-excerpt: "One image, many players, one shared puzzle, and a server that never sees your photo. Here is the story and security design behind OneImage.fyi."
+description: "How OneImage.fyi runs real-time multiplayer puzzles using AES-256-GCM encryption so the server never sees your image."
+excerpt: "One image, many players, one shared puzzle, and a server that never sees your photo."
 categories:
   - Project
   - Game Dev
@@ -34,7 +35,7 @@ That question is what led me to build [**OneImage.fyi**](https://oneimage.fyi).
 
 ## Why I Wanted to Build This
 
-I have always liked small, social web games that you can open in a tab and start playing within ten seconds. No app store download, no email verification loop, and no awkward setup. Just click a link, pick a nickname, and play.
+I have always liked small, social web games that you can open in a tab and start playing within ten seconds (similar to how I approached keeping [ImageBaker](https://q-viper.github.io/2025/03/20/imagebaker-making-image-labelling-fun/) fast and visual for computer vision work). No app store download, no email verification loop, and no awkward setup. Just click a link, pick a nickname, and play.
 
 When a puzzle game is built around personal images (a vacation snapshot, a pet photo, a couple's selfie, or an inside joke), privacy stops being a nice-to-have. People shouldn't have to wonder where their photos are stored or who can look at them just to have a ten-minute game night.
 

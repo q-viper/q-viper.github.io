@@ -13,9 +13,9 @@ tags:
     - tutorial
 header:
   teaser: assets/airflow_blog/scheduler.png
+description: "Install Apache Airflow in Windows Subsystem for Linux (WSL) and build your first DAGs and TaskFlow decorators."
 ---
 
-# Getting Started With Airflow in WSL
 This blog will be updated more on [dataqoil.com](https://dataqoil.com/2021/01/01/running-airflow-in-wsl-and-getting-started-with-it/).
 
 ## Blog Versions

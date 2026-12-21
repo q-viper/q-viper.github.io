@@ -10,9 +10,9 @@ tags:
   - Image Processing
 header:
   teaser: assets/gesture-writing/thumbnail.png
+description: "Day 5 of #7DaysOfComputerVisionProjects: build a MediaPipe hand-gesture air writing app in Python and OpenCV."
 ---
 
-# Gesture Based Writing Method
 ## Introduction
 Hello surfer, welcome to this blog where I will be writing a Python code to write something in canvas by moving fingers in front of the camera. Nearly a year ago, I was doing this project but I thougt if I could use just contours then why use gestures? In that project, I used concept of background subtraction and then with the help of contour extraction, I wrote something on canvas. It was 6 part series of blogs and I hope you will find it interesting but I am going to do the same task except using the gestures except of contours and I am not planning on using VUI (Virtual User Interface) here too because if I can use gestures then why bother writng complex code?
 
@@ -27,15 +27,15 @@ This blog is the part of the series [#7DaysOfComputerVisionProjects](https://www
 
 
 * [Gesture Based Visually Writing System Using OpenCV and Python](https://q-viper.github.io/2020/08/01/gesture-based-visually-writing-system-using-opencv-and-python/)
-* [Gesture Based Visually Writing System: Adding Visual User Interface](https://q-viper.github.io/2020/08/11/gesture-based-visually-writing-system-make-a-visual-user-interface/)
+* [Gesture Based Visually Writing System: Adding Visual User Interface](https://q-viper.github.io/2020/08/10/gesture-based-visually-writing-system-make-a-visual-user-interface/)
 * [Gesture Based Visually Writing System: Adding Virtual Animationn, New Mode and New VUI](https://q-viper.github.io/2020/08/14/gesture-based-visually-writing-system-adding-virtual-animation-new-mode-and-new-vui/)
-* [Gesture Based Visually Writing System: Add Slider, More Colors and Optimized OOP code](https://q-viper.github.io/2020/08/21/gesture-based-visually-writing-system-add-slider-more-colors-and-optimized-code/)
+* [Gesture Based Visually Writing System: Add Slider, More Colors and Optimized OOP code](https://q-viper.github.io/2020/08/20/gesture-based-visually-writing-system-add-slider-more-colors-and-optimized-code/)
 * [Gesture Based Visually Writing System: Building a Web App Using Flask](https://q-viper.github.io/2020/08/28/gesture-based-visually-writing-system-web-app/)
 
 And here is the demo of that system:
 
 <figure>
-<video src = "https://q-viper.github.io/assets/contour-writing/web app.mp4" width="100%" controls> </video>
+<video src = "https://q-viper.github.io/assets/contour-writing/web%20app.mp4" width="100%" controls> </video>
 <figcaption style = "text-align:left; font-style:italic">Gesture writing on Web App</figcaption>
 </figure> 
 

@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Advent of Code 2022 Python Solutions: Days 1–4"
+title: "Advent of Code 2022 Python Solutions: Days 1-4"
 date: 2022-12-12 09:29:17 +0100
 last_modified_at: 2026-06-16
 categories:

@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Deploy a Streamlit Image Manipulation Tool on Heroku from GitHub"
+title: "Deploy a Streamlit Image Tool on Heroku from GitHub"
 date: 2022-08-28 01:29:17 +0545
 last_modified_at: 2026-06-16
 categories:
@@ -16,8 +16,8 @@ tags:
   - "Pillow"
   - "GitHub Deployment"
   - "Web App Deployment"
-description: "A beginner-friendly guide to deploying a Python Streamlit image manipulation tool on Heroku using GitHub, requirements.txt, setup.sh, and Procfile."
-excerpt: "Learn how to deploy a Streamlit image manipulation web app on Heroku from a GitHub repository using requirements.txt, setup.sh, and Procfile."
+description: "Deploy a Python Streamlit image app on Heroku from GitHub using requirements.txt, setup.sh, and Procfile."
+excerpt: "Deploy a Python Streamlit image app on Heroku from GitHub using requirements.txt, setup.sh, and Procfile."
 header:
   teaser: assets/image_tool/app.png
   og_image: assets/image_tool/app.png
@@ -64,7 +64,7 @@ The project is a Python web app that uses:
 
 The final app should look like this:
 
-![]({{site.url}}/assets/image_tool/app.png)
+![What We Are Deploying: app]({{site.url}}/assets/image_tool/app.png)
 
 ## Important Note About Heroku Pricing
 
@@ -366,7 +366,7 @@ heroku open
 
 The app should show your Streamlit interface.
 
-![]({{site.url}}/assets/image_tool/app.png)
+![App]({{site.url}}/assets/image_tool/app.png)
 
 ## Common Deployment Problems
 

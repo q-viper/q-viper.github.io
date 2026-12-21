@@ -10,8 +10,8 @@ tags:
   - Image Processing
 header:
   teaser: assets/air-mouse/thumbnail.png
+description: "Day 2 of #7DaysOfComputerVisionProjects: control mouse movement and clicks using hand gestures with OpenCV and MediaPipe."
 ---
-# Air Mouse: Doing Mouse Operations Using Finger Gestures
 Hey surfer, in this blog, I am going to write about how can we do basic mouse operations like move pointer, click, double click and right click using only finger gestures. 
 
 This blog is the part of the series [#7DaysOfComputerVisionProjects](https://www.youtube.com/playlist?list=PLUqDn7JaCwaTbqegRNfRZmBZSxiTtL8bE). Links to the blogs and videos of each projects are:

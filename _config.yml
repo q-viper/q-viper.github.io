@@ -14,6 +14,8 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: Quassarian Viper
+name: Quassarian Viper
+url: "https://q-viper.github.io"
 email: viper.incarnation@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   A Homo Sapiens made by pile of quarks. Passionate Learner.
@@ -22,6 +24,7 @@ github_username: q-viper
 search: true
 repository: "q-viper/q-viper.github.io"
 issues_repo: "q-viper/q-viper.github.io"
+og_image: "/assets/images/pp.jpg"
 # Build settings
 markdown: kramdown
 kramdown:
@@ -56,7 +59,8 @@ include:
 # Exclude from processing.
 # The following items will not be processed, by default. Create a custom list
 # to override the default setting.
-# exclude:
+exclude:
+  - notes
 #   - Gemfile
 #   - Gemfile.lock
 #   - node_modules
@@ -127,6 +131,15 @@ defaults:
     values:
       layout: single
       author_profile: true
+  # Non-content verification / legacy HTML assets excluded from sitemap
+  - scope:
+      path: "google94aefaf0c77eedc9.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/wp-content/uploads/2020/05/FFNN-Blog.html"
+    values:
+      sitemap: false
 comments:
   provider: "utterances"
   utterances:

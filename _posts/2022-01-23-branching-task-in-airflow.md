@@ -13,6 +13,7 @@ tags:
     - tutorial
 header:
   teaser: assets/airflow_blog/graph_task.png
+description: "Use BranchPythonOperator and BranchSQLOperator in Apache Airflow to route DAG execution conditionally."
 ---
 
 ## Branching  Task in Airflow
@@ -151,7 +152,7 @@ choose_db >> stop
 
 Now, the Graph should look like below:
 
-![]({{site.url}}/assets/airflow_blog/python_branching_op.png)
+![Airflow BranchPythonOperator: python branching op]({{site.url}}/assets/airflow_blog/python_branching_op.png)
 
 But as we can see above (green boxes) it is not working as it should be. Our last should be running regardless of whether its parents runs or not.
 
@@ -247,7 +248,7 @@ md = my_dag()
 
 Now, if we run our DAG, Graph should look like below:
 
-![]({{site.url}}/assets/airflow_blog/python_branching_op_new.png)
+![Airflow BranchPythonOperator: python branching op new]({{site.url}}/assets/airflow_blog/python_branching_op_new.png)
 
 
 
@@ -272,7 +273,7 @@ pip install apache-airflow-providers-mysql
 ```
 
 While trying to make a MySQL Connection from WSL to windows, I was facing too many errors and I might not be able to share errors here,
-but I have written a solid way about **[How to use MySQL Server (from WSL) that is in Windows?]()**. Please follow the link for more info. 
+but I have written a solid way about **[How to use MySQL Server (from WSL) that is in Windows?](/2022/01/13/connecting-windows-mysql-from-wsl/)**. Please follow the link for more info. 
 
 ```python
 import logging
@@ -375,10 +376,10 @@ md = my_dag()
 Above code is slightly changed version of `BranchPythonOperator` and main changes are on:
 * Make a mysql connection using a UI. Admin > Connections > Add New
 
-![]({{site.url}}/assets/airflow_blog/create_connection.png)
+![Airflow BranchSQLOperator: create connection]({{site.url}}/assets/airflow_blog/create_connection.png)
 
 * Make sure to use the same configuration that we setup earlier. Use host as the IPv4 from `Go to Settings -> Network and Internet -> Status -> View Hardware and connection properties`.
-* `wsl_root` the username that we created for WSL. ([Please follow this blog for how we did it?]())
+* `wsl_root` the username that we created for WSL. ([Please follow this blog for how we did it?](/2022/01/13/connecting-windows-mysql-from-wsl/))
 * And use default port of MySQL 3306.
 * Also put password. 
 * We imported a new Operator `BranchSQLOperator` as `from airflow.operators.sql import BranchSQLOperator`
@@ -405,7 +406,7 @@ Above code is slightly changed version of `BranchPythonOperator` and main change
 * Then for making a flow of task, `validate_tasks(extracted) >> check_uname >>[authenticate_success, authenticate_failure]>> log_info ` is done. Which means that either one of task has to be executed among tasks inside `[]`.
 * Now our graph will look like:
 
-![]({{site.url}}/assets/airflow_blog/sql_branching_operator.png)
+![Airflow BranchSQLOperator: sql branching operator]({{site.url}}/assets/airflow_blog/sql_branching_operator.png)
 
 I have already triggered the DAG and as you can see there, the task seems to be following a trail. i.e. it is running as expected.
 

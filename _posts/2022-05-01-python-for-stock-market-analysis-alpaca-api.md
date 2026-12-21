@@ -13,6 +13,7 @@ tags:
     - nyse
 header:
   teaser: assets/alpaca/app.png
+description: "Fetch historical and streaming stock market data in Python using the Alpaca Trading API."
 ---
 
 ## Introduction

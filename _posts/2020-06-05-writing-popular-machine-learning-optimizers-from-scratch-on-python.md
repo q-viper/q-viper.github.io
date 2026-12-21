@@ -11,6 +11,7 @@ tags:
   - gradient descent
   - machine learning
   - optimization
+description: "Implement Gradient Descent, Momentum, Adagrad, RMSProp, Adam, Adamax, and Adadelta optimizers from scratch in Python."
 ---
 **Contents**
 * TOC
@@ -22,14 +23,14 @@ I might stop writing new blogs on this site so please visit [dataqoil.com](https
 This blog will include some mathematical and theoretical representation along with Python codes from scratch. Most of the codes and formulas are taken from different resources and I have given links to them also.
  
 This post is related to below posts(these posts depends on this post):
-* [Writing a Feed forward Neural Network from Scratch on Python]({{site.url}}/2020/05/30/writing-a-deep-neural-network-from-scratch-on-python/)
+* [Writing a Feed forward Neural Network from Scratch on Python]({{site.url}}/2020/05/29/writing-a-deep-neural-network-from-scratch-on-python/)
 * [Convolutional Neural Networks from Scratch on Python]({{site.url}}/2020/06/05/convolutional-neural-networks-from-scratch-on-python/)
  
 ## Before begining,
 If you want to check the files first, then please follow this link [ML From Basics](https://github.com/q-viper/ML-from-Basics).
  
  
-# 2. Contains
+## 2. Contains
 ([Optimizers Code were referenced from here.](https://www.github.com/ShivamShrirao/dnn_from_scratch))
 * Gradient Descent
 * Momentum
@@ -307,13 +308,13 @@ Where `gt` is the gradient term.
                     l.biases_v = 0
 ```
  
-# My other blogs:-
+## My other blogs:-
 * [Writing Popular Machine Learning Optimizers from Scratch on Python]({{site.url}}/2020/06/05/writing-popular-machine-learning-optimizers-from-scratch-on-python/)
-* [Writing Image Processing Class From Scratch on Python]({{site.url}}/2020/05/30/image-processing-class-from-scratch-on-python/)
-* [Writing a Deep Neural Network from Scratch on Python]({{site.url}}/2020/05/30/writing-a-deep-neural-network-from-scratch-on-python/)
+* [Writing Image Processing Class From Scratch on Python]({{site.url}}/2020/05/29/image-processing-class-from-scratch-on-python/)
+* [Writing a Deep Neural Network from Scratch on Python]({{site.url}}/2020/05/29/writing-a-deep-neural-network-from-scratch-on-python/)
 * [Convolutional Neural Networks from Scratch on Python]({{site.url}}/2020/06/05/convolutional-neural-networks-from-scratch-on-python/)
  
-# References
+## References
 * Tensorflow for Dummies by Matthew Scarpino
 * [Optimizers code were referenced from here](https://www.github.com/ShivamShrirao/dnn_from_scratch)
 * [An Overview of Gradient Descent Optimization Algorithms](https://ruder.io/optimizing-gradient-descent/index.html)

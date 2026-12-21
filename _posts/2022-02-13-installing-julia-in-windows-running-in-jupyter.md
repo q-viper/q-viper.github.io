@@ -9,6 +9,7 @@ tags:
     - jupyter
 header:
   teaser: assets/install_julia/tmp.gif
+description: "Install Julia on Windows, connect IJulia to Jupyter Notebook, and plot a Lorenz attractor."
 ---
 
 ## Installation of Julia
@@ -33,11 +34,11 @@ println("hello world")
 * Hit `jupyter notebook` from anaconda prompt or terminal.
 * Selct Julia from dropdown.
 
-![]({{site.url}}/assets/julia_install/jupyter_julia.png)
+![Test it: jupyter julia]({{site.url}}/assets/julia_install/jupyter_julia.png)
 
 * Create a new notebook and run a code.
 
-![]({{site.url}}/assets/julia_install/first_cell.png)
+![Test it: first cell]({{site.url}}/assets/julia_install/first_cell.png)
 
 ## Plot in Julia
 Lets try to plot a Lorenz Attractor visualization in Julia. For code reference check [here](https://docs.juliaplots.org/stable/).
@@ -53,7 +54,7 @@ Please have patience, it will take some time.
 
 Once done something like below will be seen.
 
-![]({{site.url}}/assets/julia_install/plots_install.png)
+![Plot in Julia: plots install]({{site.url}}/assets/julia_install/plots_install.png)
 
 ```julia
 using Plots
@@ -99,7 +100,7 @@ end every 10
 
 Once done, a `tmp.gif` file will be stored on the working directory.
 
-<img src = "{{site.url}}/assets/install_julia/tmp.gif">
+<img src = "{{site.url}}/assets/julia_install/tmp.gif">
 
 ## Reading CSV
 ### Reading Local CSV
@@ -117,4 +118,4 @@ using CSV, DataFrames
 CSV.read("country_info_lat.csv",DataFrame, header=1, delim=",")
 ```
 
-![]({{site.url}}/assets/julia_install/df.png)
+![Reading Local CSV: df]({{site.url}}/assets/julia_install/df.png)

@@ -11,9 +11,10 @@ tags:
     - plotly
 header:
   teaser: assets/stock_analysis/ppo.png
+description: "Part 2 of Stock Market Analysis in Python: explore trend and momentum indicators like MACD and PPO."
 ---
 ## Introduction
-Hello and welcome back everyone to our second part of the new blog series [Python for Stock Market Analysis](). In the last part, we explored different [types of moving averages]() like Simple Moving Average (SMA), Exponential Moving Average (EMA), Weighted Moving Average (WMA) and explored other moving metrics like Moving Median and Moving Variance. Until now we were looking only into the trend over the time and trend over the period of time. These simple metrics are used under the hood to make some assumptions in the stock markets. In this blog, we will explore some of popular metrics that are used in the stock markets which are based on Moving Averages. Please refer to the [interactive version of this blog]({{site.url}}/html_posts/python-for-stock-market-analysis-exploring-different-types-of-trend-Indicators) if you want to see the interactive plots.
+Hello and welcome back everyone to our second part of the new blog series [Python for Stock Market Analysis](/categories/#stock-market-analysis). In the last part, we explored different [types of moving averages](/2022/03/06/python-for-stock-market-analysis-moving-average/) like Simple Moving Average (SMA), Exponential Moving Average (EMA), Weighted Moving Average (WMA) and explored other moving metrics like Moving Median and Moving Variance. Until now we were looking only into the trend over the time and trend over the period of time. These simple metrics are used under the hood to make some assumptions in the stock markets. In this blog, we will explore some of popular metrics that are used in the stock markets which are based on Moving Averages. Please refer to the [interactive version of this blog]({{site.url}}/html_posts/python-for-stock-market-analysis-exploring-different-types-of-trend-Indicators) if you want to see the interactive plots.
 
 **Disclaimer:** This blog is for educational purpose only and we do not recommend taking the knowledge gained from this blog to implement in real financial exercises.
 
@@ -104,7 +105,7 @@ cols = [c for c in tdf.columns if "close" in c and "adj" not in c]
 tdf[cols].iplot(kind="line")
 ```
 
-![]({{site.url}}/assets/stock_analysis/smawma30.png)
+![Trend of Closing Price Over a 30d Periods: smawma30]({{site.url}}/assets/stock_analysis/smawma30.png)
 
 Above plot seems little bit spiked but if we zoomed it little bit, we could see the changes in the closing price and the performance of the moving averages. We can say that EMA are more closer toward the close's actual trend because it gives more importance to the latest values based on the decay term. 
 
@@ -150,7 +151,7 @@ tdf
 #### Viewing GMMA with Candlestick
 Lets try to use candlestick to visualize OHLC and the trend at the same time. Any stick will be shown green if closing price is higher than opening and red if smaller than opening price. The top stick part is high, bottom stick part is low and top rectangle line reflects open if close is smaller else it reflects closing price. An example of candlestick is:
 
-![]({{site.url}}/assets/stock_analysis/candle1.png)
+![Viewing GMMA with Candlestick: candle1]({{site.url}}/assets/stock_analysis/candle1.png)
 
 In above image, green represents where closing is greater than the opening price. 
 
@@ -206,11 +207,11 @@ fig.update_layout(
 fig.show()
 ```
 
-![]({{site.url}}/assets/stock_analysis/guppy.png)
+![Viewing GMMA with Candlestick: guppy]({{site.url}}/assets/stock_analysis/guppy.png)
 
 Looking over the last 1000 days of the trends, there can be seen crossover in around November 2 where SEMA were crossing over the LEMA, that is the sign of the price fall. Similarly, after February 15, SEMA again crossed over the LEMA and that is the sign of the price rise. 
 
-![]({{site.url}}/assets/stock_analysis/zoomed_guppy.png)
+![Viewing GMMA with Candlestick: zoomed guppy]({{site.url}}/assets/stock_analysis/zoomed_guppy.png)
 
 Above plot is interactive in our interactive blog, [please refer there for the interactive version of this blog]({{site.url}}/html_posts/python-for-stock-market-analysis-exploring-different-types-of-trend-Indicators).
 
@@ -310,11 +311,11 @@ fig.update_layout(
 fig.show()
 ```
 
-![]({{site.url}}/assets/stock_analysis/ppo_orig.png)
+![Calculation: ppo orig]({{site.url}}/assets/stock_analysis/ppo_orig.png)
 
 In above plot, we have changed the color of the histogram once the crossover happens. This allowed us to make assumptions based on the color. Also, we can see the performance of daily and the period of time at the same time by plotting candlestick.
 
-![]({{site.url}}/assets/stock_analysis/zoomed_ppo.png)
+![Calculation: zoomed ppo]({{site.url}}/assets/stock_analysis/zoomed_ppo.png)
 
 #### Reference
 * [Percentage Price Oscillator-Investopedia](https://www.investopedia.com/terms/p/ppo.asp)
@@ -395,11 +396,11 @@ fig.update_layout(
 fig.show()
 ```
 
-![]({{site.url}}/assets/stock_analysis/macd_orig.png)
+![Calculation: macd orig]({{site.url}}/assets/stock_analysis/macd_orig.png)
 
 Above plot looks similar to the PPO plot and it is because they both use same EMAs and only difference is the percentage. Looking over a zoomed version.
 
-![]({{site.url}}/assets/stock_analysis/zoomed_macd.png)
+![Calculation: zoomed macd]({{site.url}}/assets/stock_analysis/zoomed_macd.png)
 
 
 #### References 

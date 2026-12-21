@@ -11,6 +11,7 @@ tags:
     - plotly
 header:
   teaser: assets/timeseries_analysis/output_10_0.png
+description: "Part 4 of Stock Market Analysis in Python: inspect stationarity, trends, seasonality, and ACF/PACF plots."
 ---
 ## Introduction
 This is the part 4 of our Python for Stock Market Analysis series and here, we will be getting started with timeseries analysis. This part will not be exploring any prediction techniques yet as we will explore fundamental concepts in timeseries.
